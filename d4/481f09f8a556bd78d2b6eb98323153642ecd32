@@ -1,0 +1,14 @@
+streamfusion-blackhole/src/test/java/tech/streamfusion/planner/BlackholeConstraintSqlTest.java
+  h_05d51add47747d 65,77-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d4481f09f8a556bd78d2b6eb98323153642ecd32",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
