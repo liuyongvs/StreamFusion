@@ -1,0 +1,24 @@
+docs/operators/group-by.md
+  h_05d51add47747d 21-23
+docs/operators/joins/regular-join.md
+  h_05d51add47747d 127-131
+src/main/java-flink1.18/tech/streamfusion/compat/FlinkCompat.java
+  h_05d51add47747d 31,36
+src/main/java-flink1.18/tech/streamfusion/compat/JvmAggregateCompat.java
+  h_05d51add47747d 13
+src/test/java-flink1.18/tech/streamfusion/compat/FlinkTestCapabilities.java
+  h_05d51add47747d 7
+src/test/java/tech/streamfusion/FlinkMiniBatchValidationSqlHarnessTest.java
+  h_05d51add47747d 60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "321b221f37512735827c46ac6975f5df2aa2051d",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
