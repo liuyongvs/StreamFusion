@@ -1,0 +1,16 @@
+docs/connectors/odps.md
+  h_05d51add47747d 411-415
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsPartitionWriterTest.java
+  h_05d51add47747d 351-352,354-357,359-361,364,366,384-390,404-408,412
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a581e5b9aaf43ad752030b00eac32316cbc87e21",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
