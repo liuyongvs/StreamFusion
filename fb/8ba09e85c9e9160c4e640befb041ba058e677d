@@ -1,0 +1,16 @@
+.claude/research/raw-string-compatibility-strategy-2026-11-06.md
+  h_05d51add47747d 1-95
+divergences/flink-raw-string-input-admission.md
+  h_05d51add47747d 8-10,33-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fb8ba09e85c9e9160c4e640befb041ba058e677d",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
