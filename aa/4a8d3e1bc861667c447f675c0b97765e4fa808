@@ -1,0 +1,34 @@
+docs/backends/rocksdb.md
+  h_05d51add47747d 14-21
+docs/deployment.md
+  h_05d51add47747d 179-192,246-247,253-258
+docs/optimizations/arrow-unsafe-memory-checks.md
+  h_05d51add47747d 7-21
+src/main/java/tech/streamfusion/ArrowRuntime.java
+  h_05d51add47747d 1-12
+src/main/java/tech/streamfusion/Native.java
+  h_05d51add47747d 30
+src/main/java/tech/streamfusion/NativeExtensionLoader.java
+  h_05d51add47747d 44
+src/main/java/tech/streamfusion/operator/NativeAllocator.java
+  h_05d51add47747d 9,31-34
+src/main/java/tech/streamfusion/planner/PhysicalPlanScan.java
+  h_05d51add47747d 139
+src/test/java/tech/streamfusion/ArrowRuntimeTest.java
+  h_05d51add47747d 1-109
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsAllocator.java
+  h_05d51add47747d 7,16
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsArrowBridge.java
+  h_05d51add47747d 20,27-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "aa4a8d3e1bc861667c447f675c0b97765e4fa808",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
