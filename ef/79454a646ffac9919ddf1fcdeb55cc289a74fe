@@ -1,0 +1,46 @@
+docs/operators/calc-filter.md
+  h_05d51add47747d 3860-3863,4064-4068
+src/main/java/tech/streamfusion/planner/JsonStringIdentity.java
+  h_05d51add47747d 63-66,69,181
+src/main/java/tech/streamfusion/planner/RexExpression.java
+  h_05d51add47747d 2387-2388
+src/test/java-flink1.18/tech/streamfusion/planner/StringSplitAdmissionTest.java
+  h_05d51add47747d 45-52
+docs/operators/temporal-functions.md
+  h_05d51add47747d 393-394,396
+native/engine/benches/calc_expressions.rs
+  h_05d51add47747d 206
+native/engine/src/expr.rs
+  h_05d51add47747d 797-801,3517
+src/test/java/tech/streamfusion/planner/EpochMillisTimestampAdmissionTest.java
+  h_05d51add47747d 29
+native/engine/src/flink_functions/mod.rs
+  h_05d51add47747d 61
+docs/operators/group-by.md
+  h_05d51add47747d 21-23
+docs/operators/joins/regular-join.md
+  h_05d51add47747d 127-131
+src/main/java-flink1.18/tech/streamfusion/compat/FlinkCompat.java
+  h_05d51add47747d 31,36
+src/main/java-flink1.18/tech/streamfusion/compat/JvmAggregateCompat.java
+  h_05d51add47747d 25
+src/test/java-flink1.18/tech/streamfusion/compat/FlinkTestCapabilities.java
+  h_05d51add47747d 7
+src/test/java/tech/streamfusion/FlinkMiniBatchValidationSqlHarnessTest.java
+  h_05d51add47747d 60
+streamfusion-blackhole/src/test/java/tech/streamfusion/planner/BlackholeConstraintSqlTest.java
+  h_05d51add47747d 64,65,77-80
+docs/flex-poc-v3-rebase.md
+  h_05d51add47747d 3-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ef79454a646ffac9919ddf1fcdeb55cc289a74fe",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
