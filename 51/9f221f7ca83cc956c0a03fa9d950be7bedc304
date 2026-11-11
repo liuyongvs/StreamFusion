@@ -12,6 +12,12 @@ src/test/java/tech/streamfusion/FlinkClampedIntegralRoundingSqlHarness.java
   h_05d51add47747d 1-95
 src/test/java/tech/streamfusion/FlinkClampedIntegralTruncateSqlHarnessTest.java
   h_05d51add47747d 1-15
+src/main/java/tech/streamfusion/planner/JsonStringIdentity.java
+  h_05d51add47747d 50-53,56,168
+native/engine/src/expr.rs
+  h_05d51add47747d 762-766
+native/engine/src/flink_functions/mod.rs
+  h_05d51add47747d 58
 ---
 {
   "schema_version": "authorship/3.0.0",
