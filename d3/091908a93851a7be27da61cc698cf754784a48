@@ -1,9 +1,12 @@
 docs/operators/index.md
   s_473b0ca52f4c58::t_941cb7c40ad370 48-62
+  s_473b0ca52f4c58::t_ad407b3297e622 48-62
 src/main/java/tech/streamfusion/planner/NativePlannerExtension.java
   s_473b0ca52f4c58::t_f7082f6b881472 9-12
+  s_473b0ca52f4c58::t_7ffd1799f9a8e7 9-12
 src/main/java/tech/streamfusion/planner/NativePlannerExtensions.java
   s_473b0ca52f4c58::t_55cecc56b10994 1-83
+  s_473b0ca52f4c58::t_390ef4177b1a1a 1-83
 src/test/java/tech/streamfusion/planner/NativePlannerExtensionsTest.java
   s_473b0ca52f4c58::t_626e847873ed22 1-306
 ---
