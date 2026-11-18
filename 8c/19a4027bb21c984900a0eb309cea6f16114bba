@@ -1,0 +1,30 @@
+streamfusion-blackhole/pom.xml
+  h_05d51add47747d 43
+streamfusion-blackhole/src/main/java/tech/streamfusion/planner/stream/BlackholePlannerExtension.java
+  h_05d51add47747d 1-4,12,14
+streamfusion-blackhole/src/main/java/tech/streamfusion/planner/stream/BlackholeSinkMatcher.java
+  h_05d51add47747d 1-5,38
+streamfusion-blackhole/src/main/java/tech/streamfusion/planner/stream/NativeBlackholeSinkExecNode.java
+  h_05d51add47747d 1-3
+streamfusion-blackhole/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeBlackholeSink.java
+  h_05d51add47747d 1-4
+streamfusion-blackhole/src/test/java/tech/streamfusion/planner/stream/BlackholeConstraintBenchmark.java
+  h_05d51add47747d 1-3,117
+streamfusion-blackhole/src/test/java/tech/streamfusion/planner/stream/BlackholeConstraintSqlTest.java
+  h_05d51add47747d 1-3
+streamfusion-blackhole/src/test/java/tech/streamfusion/planner/stream/BlackholeOperatorDescriptionTest.java
+  h_05d51add47747d 1-3
+streamfusion-blackhole/src/test/java/tech/streamfusion/planner/stream/BlackholeSinkPlannerTest.java
+  h_05d51add47747d 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8c19a4027bb21c984900a0eb309cea6f16114bba",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
