@@ -1,0 +1,14 @@
+streamfusion-paimon1/src/test/java/tech/streamfusion/planner/PaimonSourceAdmissionTest.java
+  h_05d51add47747d 19,30,38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ebbdc0157ba51d09e64b2cdf965415c0b5c09b0e",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
