@@ -1,0 +1,18 @@
+src/test/java-flink1.18/tech/streamfusion/state/RocksDBBackendSelectionTest.java
+  h_05d51add47747d 30-52
+streamfusion-core/src/main/java-flink1.18/tech/streamfusion/compat/RocksDBBackendSelection.java
+  h_05d51add47747d 66-69,128-130
+streamfusion-core/src/main/java/tech/streamfusion/state/CanonicalStateBackend.java
+  h_05d51add47747d 36-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7485ffae68f6d415589a6fed280e0464a464acc4",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
