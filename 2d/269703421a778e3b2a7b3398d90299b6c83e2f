@@ -1,0 +1,38 @@
+streamfusion-odps/pom.xml
+  h_05d51add47747d 60
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/NativeOdpsSinkExecNode.java
+  h_05d51add47747d 1-3
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/NativeOdpsSourceExecNode.java
+  h_05d51add47747d 1-3
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/OdpsPlannerExtension.java
+  h_05d51add47747d 1-5,14,16,22
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/OdpsSinkMatcher.java
+  h_05d51add47747d 1-5,39
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/OdpsSourceMatcher.java
+  h_05d51add47747d 1-4,78
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/OdpsSourceSpec.java
+  h_05d51add47747d 1-3
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeOdpsSink.java
+  h_05d51add47747d 1-4
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeOdpsSource.java
+  h_05d51add47747d 1-5
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsConnectorIsolationTest.java
+  h_05d51add47747d 46
+streamfusion-odps/src/test/java/tech/streamfusion/planner/stream/OdpsMatcherVendorIsolationTest.java
+  h_05d51add47747d 1-3,62
+streamfusion-odps/src/test/java/tech/streamfusion/planner/stream/OdpsSinkPlannerTest.java
+  h_05d51add47747d 1-4
+streamfusion-odps/src/test/java/tech/streamfusion/planner/stream/OdpsSourcePlannerTest.java
+  h_05d51add47747d 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2d269703421a778e3b2a7b3398d90299b6c83e2f",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
