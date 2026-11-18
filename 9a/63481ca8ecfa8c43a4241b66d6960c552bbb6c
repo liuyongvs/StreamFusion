@@ -1,0 +1,20 @@
+src/test/java-flink1.18/tech/streamfusion/compat/CanonicalTestCompat.java
+  h_05d51add47747d 96-108
+src/test/java-flink2.2/tech/streamfusion/compat/CanonicalTestCompat.java
+  h_05d51add47747d 97-109
+src/test/java/tech/streamfusion/operator/CanonicalJoinPayloadStateTest.java
+  h_05d51add47747d 234
+src/test/java/tech/streamfusion/operator/CanonicalJoinStateInteropTest.java
+  h_05d51add47747d 798
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9a63481ca8ecfa8c43a4241b66d6960c552bbb6c",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
