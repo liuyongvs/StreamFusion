@@ -1,57 +1,57 @@
-streamfusion-sls/pom.xml
-  h_05d51add47747d 113
-streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsViewMetadataITTest.java
-  h_05d51add47747d 25,62,85,88
-divergences/32-sls-direct-source-decode.md
-  h_05d51add47747d 6-7
-divergences/README.md
-  h_05d51add47747d 79-80
-src/main/java/tech/streamfusion/planner/PhysicalPlanScan.java
-  h_05d51add47747d 178-182,269-280
-docs/optimizations/sls-direct-source.md
-  h_05d51add47747d 6-9,26
-streamfusion-sls/src/test/java/tech/streamfusion/planner/SlsSourceSharingTest.java
-  h_05d51add47747d 50-51,53
-src/main/java/tech/streamfusion/planner/NativePlannerExtension.java
-  h_05d51add47747d 15-23
 streamfusion-sls/src/test/java/tech/streamfusion/planner/SlsSourcePlannerTest.java
   h_05d51add47747d 131-136,185,339-340,426-428,431,435,440,479,497-498,514,535,553
-docs/sls-benchmarks.md
-  h_05d51add47747d 6-9
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsDirectSourcePlannerTest.java
+  h_05d51add47747d 42,52,57-58,73,95,98
 docs/operators/index.md
   h_05d51add47747d 24-31
-streamfusion-sls/src/main/java/tech/streamfusion/planner/SlsSourceSpec.java
-  h_05d51add47747d 92,110-117
-streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsRowFormatITTest.java
-  h_05d51add47747d 67
+streamfusion-sls/src/main/java/tech/streamfusion/planner/SlsPlannerExtension.java
+  h_05d51add47747d 4,10-14
+streamfusion-sls/src/test/java/tech/streamfusion/planner/SlsMatcherVendorIsolationTest.java
+  h_05d51add47747d 4,47-50,108
+streamfusion-sls/src/test/java/tech/streamfusion/planner/SlsRawStringInputPlanTest.java
+  h_05d51add47747d 1-153
+divergences/flink-raw-string-input-admission.md
+  h_05d51add47747d 1-30
 src/test/java/tech/streamfusion/planner/NativePlannerExtensionsTest.java
   h_05d51add47747d 72-76,86
+docs/connectors/sls.md
+  h_05d51add47747d 33-34,219-220,229,246-274,326,332-334,374-375,410-412,544-545,581,588-593,604-606,773-775
+src/main/java/tech/streamfusion/planner/NativePlannerExtension.java
+  h_05d51add47747d 15-23
+divergences/README.md
+  h_05d51add47747d 79-80
 streamfusion-sls/src/test/java/tech/streamfusion/planner/SlsKvComputedColumnPlanTest.java
   h_05d51add47747d 96,110
 streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsRowFormatPlannerTest.java
   h_05d51add47747d 46,56-57,61,64-66,70-71
-streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsDirectSourcePlannerTest.java
-  h_05d51add47747d 42,52,57-58,73,95,98
-streamfusion-sls/src/test/java/tech/streamfusion/planner/SlsRawStringInputPlanTest.java
-  h_05d51add47747d 1-153
-streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsRowITSupportTest.java
-  h_05d51add47747d 84,95
-docs/connectors/sls.md
-  h_05d51add47747d 33-34,219-220,229,246-274,326,332-334,374-375,410-412,544-545,581,588-593,604-606,773-775
-streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsDirectSourceITTest.java
-  h_05d51add47747d 21,56,76,79
-streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsDirectSourceTest.java
-  h_05d51add47747d 14-17,40-41,659-720
-streamfusion-sls/src/test/java/tech/streamfusion/planner/SlsMatcherVendorIsolationTest.java
-  h_05d51add47747d 4,47-50,108
 streamfusion-sls/src/test/java/tech/streamfusion/planner/SlsSourceDefaultsTest.java
   h_05d51add47747d 43
-divergences/flink-raw-string-input-admission.md
-  h_05d51add47747d 1-30
+src/main/java/tech/streamfusion/planner/PhysicalPlanScan.java
+  h_05d51add47747d 178-182,269-280
+docs/sls-benchmarks.md
+  h_05d51add47747d 6-9
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsDirectSourceITTest.java
+  h_05d51add47747d 21,56,76,79
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsRowITSupportTest.java
+  h_05d51add47747d 84,95
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsRowFormatITTest.java
+  h_05d51add47747d 67
+streamfusion-sls/src/main/java/tech/streamfusion/planner/SlsSourceSpec.java
+  h_05d51add47747d 92,110-117
+streamfusion-sls/src/test/java/tech/streamfusion/planner/SlsSourceSharingTest.java
+  h_05d51add47747d 50-51,53
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsDirectSourceTest.java
+  h_05d51add47747d 14-17,40-41,659-720
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsViewMetadataITTest.java
+  h_05d51add47747d 25,62,85,88
 streamfusion-sls/src/main/java/tech/streamfusion/planner/SlsSourceMatcher.java
   h_05d51add47747d 28-29,71-106,249-250,322-326
-streamfusion-sls/src/main/java/tech/streamfusion/planner/SlsPlannerExtension.java
-  h_05d51add47747d 4,10-14
+docs/optimizations/sls-direct-source.md
+  h_05d51add47747d 6-9,26
+divergences/32-sls-direct-source-decode.md
+  h_05d51add47747d 6-7
+streamfusion-sls/pom.xml
+  h_05d51add47747d 113
 ---
 {
   "schema_version": "authorship/3.0.0",
