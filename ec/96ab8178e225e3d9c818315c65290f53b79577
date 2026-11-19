@@ -1,0 +1,34 @@
+docs/operators/calc-filter.md
+  h_05d51add47747d 4115-4124
+native/engine/expression-protocol.json
+  h_05d51add47747d 1476-1487
+native/engine/src/expr.rs
+  h_05d51add47747d 2644-2647
+native/engine/src/expression_protocol.rs
+  h_05d51add47747d 163-165
+native/engine/src/flink_functions/certified.rs
+  h_05d51add47747d 35-37
+native/engine/src/flink_functions/literal_regex.rs
+  h_05d51add47747d 5,13-73,278-355
+native/engine/src/flink_functions/mod.rs
+  h_05d51add47747d 377-385
+src/test/java-flink1.18/tech/streamfusion/FlinkLiteralRegexSqlHarnessTest.java
+  h_05d51add47747d 14-27
+src/test/java-flink1.18/tech/streamfusion/planner/LiteralRegexAdmissionTest.java
+  h_05d51add47747d 19,23,56,145-146,153-155
+streamfusion-core/src/main/java/tech/streamfusion/planner/RexExpression.java
+  h_05d51add47747d 2008,5097,5101,5105
+streamfusion-core/src/main/java/tech/streamfusion/planner/common/CertifiedOp.java
+  h_05d51add47747d 31-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ec96ab8178e225e3d9c818315c65290f53b79577",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
