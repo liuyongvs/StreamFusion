@@ -1,0 +1,14 @@
+streamfusion-odps/src/main/resources/META-INF/services/tech.streamfusion.planner.NativePlannerExtension
+  h_05d51add47747d 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0235a3cba2d07c81f16e53c79c9fcebc2f591b93",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
