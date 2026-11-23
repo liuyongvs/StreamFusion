@@ -1,0 +1,20 @@
+docs/operators/calc-filter-strings.md
+  h_05d51add47747d 475-477
+streamfusion-core/src/main/java/tech/streamfusion/planner/ByteStringSource.java
+  h_05d51add47747d 5
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/ByteStringInputs.java
+  h_05d51add47747d 374,376
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsKvComputedColumnPlanTest.java
+  h_05d51add47747d 80,120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0c8acba61a17b00c48e4859a15a39c96227aab30",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
