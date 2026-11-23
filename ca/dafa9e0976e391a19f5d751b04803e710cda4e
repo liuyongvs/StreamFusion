@@ -1,0 +1,42 @@
+dev/runtime-layout/operators.tsv
+  h_05d51add47747d 40
+dev/tools/tests/test_release_modules.py
+  h_05d51add47747d 14
+dev/tools/tests/test_sls_arrow_source_bench_report.py
+  h_05d51add47747d 10
+dev/tools/tests/test_sls_bench_report.py
+  h_05d51add47747d 15
+dev/tools/tests/test_sls_source_throughput_report.py
+  h_05d51add47747d 12
+dev/tools/tests/test_stage_javadoc_sources.py
+  h_05d51add47747d 11
+docs/flex-poc-v5-rebase.md
+  h_05d51add47747d 1-53
+native/engine/src/calc.rs
+  h_05d51add47747d 644-657
+native/engine/src/calc/byte_strings.rs
+  h_05d51add47747d 5-9,17-23,32-33
+native/engine/src/expr.rs
+  h_05d51add47747d 687-695,708-723,748-750
+streamfusion-core/pom.xml
+  h_05d51add47747d 26-36
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkBlinkConcatSqlHarnessTest.java
+  h_05d51add47747d 3-4
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkEpochMillisTimestampSqlHarnessTest.java
+  h_05d51add47747d 3-4
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkKeyValueSqlHarnessTest.java
+  h_05d51add47747d 3-4
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkLengthSqlHarnessTest.java
+  h_05d51add47747d 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cadafa9e0976e391a19f5d751b04803e710cda4e",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
