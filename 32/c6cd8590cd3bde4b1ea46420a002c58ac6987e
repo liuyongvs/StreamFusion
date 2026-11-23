@@ -1,0 +1,28 @@
+docs/connectors/blackhole.md
+  h_05d51add47747d 72-73
+docs/connectors/sls.md
+  h_05d51add47747d 238-241
+streamfusion-blackhole/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeBlackholeSink.java
+  h_05d51add47747d 3,16
+streamfusion-blackhole/src/test/java/tech/streamfusion/blackhole/ArrowBlackholeSinkFunctionTest.java
+  h_05d51add47747d 10,35,43-44,47-75
+streamfusion-core/src/main/java/tech/streamfusion/planner/ByteStringSink.java
+  h_05d51add47747d 1-4
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/ByteStringInputs.java
+  h_05d51add47747d 12,178-179,191-192,194-196,204-210
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeCalc.java
+  h_05d51add47747d 288-291
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSourceSharingTest.java
+  h_05d51add47747d 62-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "32c6cd8590cd3bde4b1ea46420a002c58ac6987e",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
