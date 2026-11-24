@@ -1,0 +1,29 @@
+docs/connectors/sls.md
+  s_b1a9e8a630c5a0::t_aeca85b119d5fc 257-261
+docs/operators/calc-filter-temporal.md
+  s_b1a9e8a630c5a0::t_415530cb7517a0 27-32
+docs/optimizations/index.md
+  s_b1a9e8a630c5a0::t_5fb41b052d8944 65
+docs/optimizations/odps-stream-tunnel.md
+  s_b1a9e8a630c5a0::t_e4e7d3b1fde051 92-94
+mkdocs.yml
+  s_b1a9e8a630c5a0::t_6e5417d60148b3 184
+streamfusion-runtime/src/test/java/tech/streamfusion/FlinkFromUnixTimeSqlHarnessTest.java
+  s_b1a9e8a630c5a0::t_2b5200432c770b 88-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1b7f2a847bb65632f352395168eb841f448bfc84",
+  "prompts": {},
+  "sessions": {
+    "s_b1a9e8a630c5a0": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "4307917c-ef20-4032-90ba-e3e928da3601",
+        "model": "antchat/GLM-5.3-Flash"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
