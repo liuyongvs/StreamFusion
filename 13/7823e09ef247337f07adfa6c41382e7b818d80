@@ -1,0 +1,22 @@
+docs/connectors/paimon.md
+  h_05d51add47747d 59-65
+streamfusion-paimon/src/main/java/tech/streamfusion/planner/stream/NativePaimonSinkExecNode.java
+  h_05d51add47747d 264-269
+streamfusion-paimon/src/test/java/tech/streamfusion/paimon/PaimonAppendRoutingPlanTest.java
+  h_05d51add47747d 1-79
+streamfusion-paimon1/pom.xml
+  h_05d51add47747d 225
+streamfusion-paimon1/src/main/java/tech/streamfusion/planner/stream/NativePaimonSinkExecNode.java
+  h_05d51add47747d 190-195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "137823e09ef247337f07adfa6c41382e7b818d80",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
