@@ -1,0 +1,36 @@
+divergences/byte-preserving-flink-strings.md
+  h_05d51add47747d 60-66,69
+docs/connectors/sls.md
+  h_05d51add47747d 218-249
+streamfusion-core/src/main/java/tech/streamfusion/arrow/StringCacheColumns.java
+  h_05d51add47747d 87,91-109
+streamfusion-core/src/main/java/tech/streamfusion/operator/RowDataArrowConverter.java
+  h_05d51add47747d 141-144
+streamfusion-core/src/main/java/tech/streamfusion/planner/ByteStringSource.java
+  h_05d51add47747d 1-12
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/ByteStringInputs.java
+  h_05d51add47747d 11,49,52,54,187
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/SlsSourceSpec.java
+  h_05d51add47747d 48-49,62-87,97-98,111-127,255-262,320-324
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeSlsSource.java
+  h_05d51add47747d 3,20,55-75,103-108
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsTextArrowDeserializer.java
+  h_05d51add47747d 17,34-35,39,61-62,88-108,117-138,154-155,177,223,263-265,267-268,276,283-286,291,293,304,306,311,315-321
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsVectorValues.java
+  h_05d51add47747d 18-21
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSourceSharingTest.java
+  h_05d51add47747d 72-89
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsBlinkByteStringCalcTest.java
+  h_05d51add47747d 1-404
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e0a37d47f452e02ee4bc0be96973084c97c010c4",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

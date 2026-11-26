@@ -1,0 +1,122 @@
+dev/runtime-layout/operators.tsv
+  h_05d51add47747d 40
+dev/tools/tests/test_release_modules.py
+  h_05d51add47747d 14
+dev/tools/tests/test_sls_bench_report.py
+  h_05d51add47747d 15,16
+dev/tools/tests/test_stage_javadoc_sources.py
+  h_05d51add47747d 11,13
+docs/flex-poc-v5-rebase.md
+  h_05d51add47747d 1-31,32-35,36,37-40,41-47,48-51,52-53,54-61,62-93
+native/engine/src/calc.rs
+  h_05d51add47747d 644-657
+native/engine/src/calc/byte_strings.rs
+  h_05d51add47747d 5-9,13-18,23-28,29-34,35,44-45,164-252
+native/engine/src/expr.rs
+  h_05d51add47747d 826-834,847-862,890-892
+streamfusion-core/pom.xml
+  h_05d51add47747d 26-36
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkBlinkConcatSqlHarnessTest.java
+  h_05d51add47747d 3-4
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkEpochMillisTimestampSqlHarnessTest.java
+  h_05d51add47747d 3-4
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkKeyValueSqlHarnessTest.java
+  h_05d51add47747d 3-4
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkLengthSqlHarnessTest.java
+  h_05d51add47747d 3-4
+bin/check-internal-artifacts.py
+  h_05d51add47747d 2,6-8,11
+bin/odps-stream-bench-report.py
+  h_05d51add47747d 2,4,6-8,11
+bin/sls-arrow-source-bench-report.py
+  h_05d51add47747d 2,4,6-8,11
+bin/sls-bench-report.py
+  h_05d51add47747d 2,4,6-8,11
+bin/sls-bench.sh
+  h_05d51add47747d 27-28
+bin/sls-sink-bench-report.py
+  h_05d51add47747d 2,4,6-11
+bin/sls-source-bench-report.py
+  h_05d51add47747d 2,4,6-11
+bin/sls-source-throughput-bench.sh
+  h_05d51add47747d 10-12
+bin/sls-source-throughput-report.py
+  h_05d51add47747d 2,4,6-8,10-11
+bin/stage-javadoc-sources.py
+  h_05d51add47747d 2,6-8,11
+dev/tools/benchmarks/odps_stream_report.py
+  h_05d51add47747d 1-50
+dev/tools/benchmarks/sls_arrow_report.py
+  h_05d51add47747d 1-71
+dev/tools/benchmarks/sls_report.py
+  h_05d51add47747d 1-116
+dev/tools/benchmarks/sls_sink_report.py
+  h_05d51add47747d 1-6
+dev/tools/benchmarks/sls_source_report.py
+  h_05d51add47747d 1-6
+dev/tools/benchmarks/sls_throughput_report.py
+  h_05d51add47747d 1-98
+dev/tools/checks/internal_artifacts.py
+  h_05d51add47747d 1-165
+dev/tools/checks/stage_javadoc_sources.py
+  h_05d51add47747d 1-107
+dev/tools/tests/test_internal_artifacts.py
+  h_05d51add47747d 14,30-32
+dev/tools/tests/test_sls_arrow_source_bench_report.py
+  h_05d51add47747d 10
+dev/tools/tests/test_sls_source_throughput_report.py
+  h_05d51add47747d 12
+dev/tools/tests/test_tool_entrypoints.py
+  h_05d51add47747d 23
+docs/sls-benchmarks.md
+  h_05d51add47747d 620
+native/engine/src/flink_functions/byte_string.rs
+  h_05d51add47747d 1
+native/engine/src/flink_functions/byte_string_text.rs
+  h_05d51add47747d 238-273
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/ByteStringInputs.java
+  h_05d51add47747d 12,178-179,191-192,194-196,204-210,212-215,217,228-251,383,386
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StockCompiledPlanLowering.java
+  h_05d51add47747d 4025-4030,4047
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/runtime/stream/sql/FlinkBlinkByteStringConcatSqlHarnessTest.java
+  h_05d51add47747d 61-62,89,117-118,146-147
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsBlinkByteStringCalcTest.java
+  h_05d51add47747d 180,183-195
+docs/operators/calc-filter-strings.md
+  h_05d51add47747d 473-474,475-477
+streamfusion-runtime/src/test/java/tech/streamfusion/runtime/stream/sql/FlinkByteStringConcatSqlHarnessTest.java
+  h_05d51add47747d 148-157
+docs/connectors/blackhole.md
+  h_05d51add47747d 72-73
+docs/connectors/sls.md
+  h_05d51add47747d 238-241
+streamfusion-blackhole/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeBlackholeSink.java
+  h_05d51add47747d 3,16
+streamfusion-blackhole/src/test/java/tech/streamfusion/blackhole/ArrowBlackholeSinkFunctionTest.java
+  h_05d51add47747d 10,35,43-44,47-75
+streamfusion-core/src/main/java/tech/streamfusion/planner/ByteStringSink.java
+  h_05d51add47747d 1-4
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeCalc.java
+  h_05d51add47747d 293-296
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSourceSharingTest.java
+  h_05d51add47747d 62-64
+streamfusion-core/src/main/java/tech/streamfusion/planner/ByteStringSource.java
+  h_05d51add47747d 5
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsKvComputedColumnPlanTest.java
+  h_05d51add47747d 80,120
+docs/deployment.md
+  h_05d51add47747d 5
+mkdocs.yml
+  h_05d51add47747d 126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bcbd125368003997ef8988942b61b4e41a39a6c9",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
