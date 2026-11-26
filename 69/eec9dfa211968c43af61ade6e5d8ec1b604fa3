@@ -1,0 +1,42 @@
+streamfusion-paimon1/src/main/java/tech/streamfusion/planner/stream/NativePaimonSinkExecNode.java
+  s_9ba0405ef6722f::t_8aaa4a02c98d05 188-189,192-197
+streamfusion-paimon/src/test/java/tech/streamfusion/paimon/PaimonAppendRoutingPlanTest.java
+  s_9ba0405ef6722f::t_90cb0860ad466c 1-87,89-150
+  s_9ba0405ef6722f::t_fd6f5e149ec61e 88
+docs/optimizations/paimon-local-append.md
+  s_9ba0405ef6722f::t_e74d0320b1a461 12
+  s_9ba0405ef6722f::t_37bb518211d7de 1-11,13-29
+streamfusion-paimon/src/test/java/tech/streamfusion/paimon/PaimonAppendRoutingRecoveryTest.java
+  s_9ba0405ef6722f::t_e9c8e8796f8a2f 1-140,143-172
+  s_9ba0405ef6722f::t_da273bf3929bf6 141-142
+mkdocs.yml
+  s_9ba0405ef6722f::t_9df991e7a1f70d 169
+streamfusion-paimon/src/main/java/tech/streamfusion/planner/stream/NativePaimonSinkExecNode.java
+  s_9ba0405ef6722f::t_8aaa4a02c98d05 262-263,265-270
+.github/workflows/paimon1.yml
+  s_9ba0405ef6722f::t_f1cfbad687c223 70
+docs/ci.md
+  s_9ba0405ef6722f::t_88847af440f483 695-698
+docs/connectors/paimon.md
+  s_9ba0405ef6722f::t_f59f99428205a6 54-61,63-67
+docs/optimizations/index.md
+  s_9ba0405ef6722f::t_ffa47302ba57eb 74
+streamfusion-paimon1/pom.xml
+  s_9ba0405ef6722f::t_7338bfd1cc9720 225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "69eec9dfa211968c43af61ade6e5d8ec1b604fa3",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
