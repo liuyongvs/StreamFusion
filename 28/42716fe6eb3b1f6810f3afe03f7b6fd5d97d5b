@@ -1,0 +1,34 @@
+docs/flex-poc-v6-rebase.md
+  s_9ba0405ef6722f::t_90eeec572222cb 45-79
+  s_9ba0405ef6722f::t_fdfd4eb771b36e 1-44,80-83
+docs/deployment.md
+  s_9ba0405ef6722f::t_fdfd4eb771b36e 5
+docs/flink-compatibility.md
+  s_9ba0405ef6722f::t_fdfd4eb771b36e 31
+mkdocs.yml
+  s_9ba0405ef6722f::t_fdfd4eb771b36e 127
+docs/connectors/sls.md
+  s_9ba0405ef6722f::t_bf90bd93513e63 349-354
+docs/flex-poc-v5-rebase.md
+  s_9ba0405ef6722f::t_fdfd4eb771b36e 3-5
+bin/prepare-odps-benchmark-baseline.py
+  s_9ba0405ef6722f::t_d8a6e7eae77449 2,4,6-8
+dev/tools/benchmarks/prepare_odps_baseline.py
+  s_9ba0405ef6722f::t_1beb425cd9913b 1-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2842716fe6eb3b1f6810f3afe03f7b6fd5d97d5b",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
