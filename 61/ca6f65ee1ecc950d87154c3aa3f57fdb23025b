@@ -2,6 +2,7 @@ divergences/byte-preserving-flink-strings.md
   h_05d51add47747d 15-16,42-63
 native/engine/src/calc.rs
   h_05d51add47747d 5-6,209,397-408,411,432-440,450,527-534,542,665-666,668-669
+  s_9ba0405ef6722f::t_5c28b61bccc45b 526,644-650,667
 native/engine/src/calc/byte_strings.rs
   h_05d51add47747d 1-4,31-272
 native/engine/src/expr.rs
@@ -26,6 +27,7 @@ streamfusion-core/src/main/java/tech/streamfusion/planner/HostStringInputs.java
   h_05d51add47747d 29,111
 streamfusion-core/src/main/java/tech/streamfusion/planner/stream/ByteStringInputs.java
   h_05d51add47747d 12,14-15,70-71,85,168-169,171,174,176-177,189-190,196,215-216,231,234-235,244,258-260,385-386,406-407
+  s_9ba0405ef6722f::t_5c28b61bccc45b 204,212,218,220,252-253,272,329-336,341,345-346,354,401,403,408-426
 streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StockCompiledPlanLowering.java
   h_05d51add47747d 4022-4032,4037-4046
 streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeCalc.java
@@ -43,6 +45,16 @@ streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StreamPlanScan.
   "humans": {
     "h_05d51add47747d": {
       "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
     }
   }
 }
