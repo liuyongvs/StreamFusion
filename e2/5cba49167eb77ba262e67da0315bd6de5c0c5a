@@ -1,0 +1,31 @@
+docs/operators/calc-filter-numeric.md
+  s_9ba0405ef6722f::t_612695e0e3092d 23-25
+docs/optimizations/scalar-function-kernels.md
+  s_9ba0405ef6722f::t_be19447ca567d4 292-306
+  s_9ba0405ef6722f::t_6daabcdbe1b526 221-291,307-327
+docs/benchmarks/results/integer-bucket-fusion-2026-12-01.json
+  s_9ba0405ef6722f::t_be19447ca567d4 45-54,56-57,59-72,75-172,175-302
+  s_9ba0405ef6722f::t_20157e8b1b445e 1-44,55,58,73-74,173-174,303-304
+native/engine/benches/calc_expressions.rs
+  s_9ba0405ef6722f::t_25ab0ed6f194d9 638-645,685-691
+native/engine/src/expr.rs
+  s_9ba0405ef6722f::t_62bcf38af6a454 968-985,995,3183-3376
+streamfusion-runtime/src/test/java/tech/streamfusion/FlinkStringProjectionSqlHarnessTest.java
+  s_9ba0405ef6722f::t_5c876d692c8120 92-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e25cba49167eb77ba262e67da0315bd6de5c0c5a",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
