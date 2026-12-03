@@ -1,0 +1,65 @@
+streamfusion-core/src/main/java/tech/streamfusion/planner/JsonStringIdentity.java
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 42-52,66-69,72,196
+streamfusion-core/src/main/java/tech/streamfusion/planner/RexExpression.java
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 2151-2155,2944-2949,5423-5500,5502-5509
+native/engine/src/flink_functions/split_part.rs
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 1-264
+docs/operators/calc-filter-strings.md
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 29-86,1948-1986,2133-2180,2190-2197
+native/engine/src/flink_functions/certified.rs
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 35-37
+streamfusion-core/src/main/java/tech/streamfusion/planner/common/ScalarOp.java
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 221-225
+native/engine/src/flink_functions/split_index.rs
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 80-120,188,198-199,323-429
+native/engine/src/flink_functions/literal_regex.rs
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 1-596
+streamfusion-core/src/main/java/tech/streamfusion/planner/common/CertifiedOp.java
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 32-34
+streamfusion-core/src/main/java/tech/streamfusion/planner/ScalarFunctionSemantics.java
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 30-32,130-131
+streamfusion-core/src/main/java-flink2.2/tech/streamfusion/compat/FlinkCompat.java
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 52-56,61-63
+native/engine/expression-protocol.json
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 1111-1130,1493-1504
+streamfusion-core/src/main/java-flink1.18/tech/streamfusion/compat/FlinkCompat.java
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 49-55,103-108
+streamfusion-core/src/test/java/tech/streamfusion/planner/JsonStringIdentityTest.java
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 39-56
+native/engine/src/flink_functions/mod.rs
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 37,98,382-392
+streamfusion-core/src/test/java-flink1.18/tech/streamfusion/planner/LiteralRegexAdmissionTest.java
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 1-157
+native/engine/benches/calc_expressions.rs
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 89-143
+docs/operators/calc-filter-jvm-collections.md
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 285-291
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkStringSplitSqlHarnessTest.java
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 1-251
+native/engine/src/expression_protocol.rs
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 178-180,399-403
+native/engine/benches/scalar_registry.rs
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 329-339
+streamfusion-core/src/test/java-flink1.18/tech/streamfusion/planner/StringSplitAdmissionTest.java
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 1-165
+native/engine/src/expr.rs
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 2971-2974
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkLiteralRegexSqlHarnessTest.java
+  s_9ba0405ef6722f::t_8cdcb36ee6ecdd 1-340
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f9bec87e29db772d643b1b96e10f2ac4e05e0ff9",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
