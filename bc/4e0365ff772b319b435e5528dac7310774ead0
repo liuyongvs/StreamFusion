@@ -1,0 +1,25 @@
+.github/workflows/paimon1.yml
+  s_9ba0405ef6722f::t_8b0c230d4e059b 80
+docs/connectors/paimon.md
+  s_9ba0405ef6722f::t_8b0c230d4e059b 51-53
+streamfusion-paimon1/src/main/java/tech/streamfusion/planner/stream/PaimonSinkMatcher.java
+  s_9ba0405ef6722f::t_8b0c230d4e059b 155-158
+streamfusion-paimon1/src/test/java/tech/streamfusion/paimon/RlakeAppendRoutingPlanTest.java
+  s_9ba0405ef6722f::t_8b0c230d4e059b 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bc4e0365ff772b319b435e5528dac7310774ead0",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

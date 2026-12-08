@@ -1,0 +1,58 @@
+native/engine/src/expr.rs
+  s_9ba0405ef6722f::t_107ac6f4a0dec7 918
+  s_9ba0405ef6722f::t_b0d45c288da98e 893-899,904-917,930,949,1059-1060,1264,1273-1280,1287-1291,1321-1326,1330-1333,4064-4213
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeFilter.java
+  s_9ba0405ef6722f::t_b0d45c288da98e 121
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/runtime/stream/sql/FlinkBlinkByteStringConcatSqlHarnessTest.java
+  s_9ba0405ef6722f::t_b0d45c288da98e 1-171
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeCalc.java
+  s_9ba0405ef6722f::t_b0d45c288da98e 196-198,200,259-260
+native/engine/src/flink_functions/byte_concat.rs
+  s_9ba0405ef6722f::t_b0d45c288da98e 14-29,55-65,75-77,90-92,97-100,115,131-133,159-190
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalRowDataToArrow.java
+  s_9ba0405ef6722f::t_b0d45c288da98e 161-164
+native/engine/src/calc/byte_strings.rs
+  s_9ba0405ef6722f::t_b0d45c288da98e 1-272
+native/engine/src/flink_functions/byte_string.rs
+  s_9ba0405ef6722f::t_b0d45c288da98e 1-199
+streamfusion-core/src/main/java/tech/streamfusion/operator/NativeCalcOperator.java
+  s_9ba0405ef6722f::t_b0d45c288da98e 91-95
+streamfusion-core/src/main/java/tech/streamfusion/planner/HostStringInputs.java
+  s_9ba0405ef6722f::t_b0d45c288da98e 111
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/ByteStringInputs.java
+  s_9ba0405ef6722f::t_b0d45c288da98e 200,208,216,222,224,256-257,276,333-340,345,349-350,358,389-390,405,407,411-430
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/planner/stream/BlinkConcatCompiledPlanTest.java
+  s_9ba0405ef6722f::t_b0d45c288da98e 1-63
+divergences/byte-preserving-flink-strings.md
+  s_9ba0405ef6722f::t_b0d45c288da98e 15-16,42-62
+docs/operators/calc-filter-strings.md
+  s_9ba0405ef6722f::t_b0d45c288da98e 37-40,46-57,59-63,73-75,432,451-453,464-471
+native/engine/src/flink_functions/mod.rs
+  s_9ba0405ef6722f::t_b0d45c288da98e 68
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StockCompiledPlanLowering.java
+  s_9ba0405ef6722f::t_b0d45c288da98e 4016-4026,4031-4040
+streamfusion-runtime/src/test/java/tech/streamfusion/runtime/stream/sql/FlinkByteStringConcatSqlHarnessTest.java
+  s_9ba0405ef6722f::t_b0d45c288da98e 416-419,426-437,447
+native/engine/src/calc.rs
+  s_9ba0405ef6722f::t_b0d45c288da98e 5-6,209,397-408,411,432-440,450,526-534,542,644-650,665-668
+native/engine/src/flink_functions/byte_concat_ws.rs
+  s_9ba0405ef6722f::t_b0d45c288da98e 11-18,21,28,33-37,56,127-131,143,161-164,190-230
+streamfusion-core/src/test/java/tech/streamfusion/operator/NativeByteStringCalcTest.java
+  s_9ba0405ef6722f::t_b0d45c288da98e 1-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a9d2ec50994eb11c7246896f9bb9defb25b50252",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

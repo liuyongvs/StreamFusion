@@ -1,0 +1,38 @@
+dev/tools/tests/test_ci_lake_tests.py
+  s_9ba0405ef6722f::t_01ba538ca87cf5 14,28,54-55
+docs/ci.md
+  s_9ba0405ef6722f::t_3804675bff9464 2121-2131
+streamfusion-runtime/src/test/java/tech/streamfusion/FlinkValuesLeafSqlHarnessTest.java
+  s_9ba0405ef6722f::t_28fecf95465669 96-101
+  s_9ba0405ef6722f::t_01ba538ca87cf5 13,87-95,102-107
+  s_9ba0405ef6722f::t_fdbabd4aab3018 40-41,49,108
+dev/tools/tests/test_ci_maven_dependencies.py
+  s_9ba0405ef6722f::t_1c7a822da6c4f0 296-299,301,346-347
+  s_9ba0405ef6722f::t_01ba538ca87cf5 20,293,304
+dev/tools/tests/test_ci_java_build.py
+  s_9ba0405ef6722f::t_01ba538ca87cf5 16,142,177-178
+dev/tools/tests/test_ci_runtime_test_shards.py
+  s_9ba0405ef6722f::t_01ba538ca87cf5 19,281,285
+  s_9ba0405ef6722f::t_05da7077665910 434
+  s_9ba0405ef6722f::t_bab4a9c6a3332f 360-361,363
+dev/tools/tests/maven_fixtures.py
+  s_9ba0405ef6722f::t_01ba538ca87cf5 1-50
+.github/workflows/ci-test-suites.yml
+  s_9ba0405ef6722f::t_01ba538ca87cf5 214-215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a6db7d517cd354fc1388906e6918b2bf20e407df",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

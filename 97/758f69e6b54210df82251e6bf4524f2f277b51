@@ -1,0 +1,29 @@
+docs/flex-poc-v7-rebase.md
+  s_9ba0405ef6722f::t_e1eda99bd0d1be 51-91
+docs/upstream-flink-suite.md
+  s_9ba0405ef6722f::t_62a1b08eba0796 973-974
+docs/optimizations/odps-arrow-schema-binding.md
+  s_9ba0405ef6722f::t_62a1b08eba0796 40-42
+docs/connectors/maxcompute-upstream.md
+  s_9ba0405ef6722f::t_62a1b08eba0796 23-24,26
+mkdocs.yml
+  s_9ba0405ef6722f::t_e51d07c2f53969 130
+docs/flex-poc-v7.md
+  s_9ba0405ef6722f::t_e51d07c2f53969 13-15,26-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "97758f69e6b54210df82251e6bf4524f2f277b51",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
