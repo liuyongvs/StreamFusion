@@ -1,0 +1,28 @@
+dev/tools/suites/maxcompute.py
+  s_b1e607a7fbe583::t_f49bf452192880 98
+docs/connectors/maxcompute.md
+  s_b1e607a7fbe583::t_475e6f3e135386 396-398
+dev/tools/tests/test_maxcompute_suite.py
+  s_b1e607a7fbe583::t_b49acd308bb373 12-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4b16652547660a0dbdff497a48c32035c010713b",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_475e6f3e135386": 29,
+    "t_b49acd308bb373": 29,
+    "t_f49bf452192880": 29
+  }
+}
