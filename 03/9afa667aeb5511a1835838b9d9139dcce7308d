@@ -16,6 +16,7 @@ streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsVectorValues.java
   s_9ba0405ef6722f::t_823092973ca651 18-21
 streamfusion-core/src/main/java/tech/streamfusion/planner/stream/ByteStringInputs.java
   s_9ba0405ef6722f::t_823092973ca651 13,44,46-50,55-61,87-91,94-95,219-221,229
+  s_9ba0405ef6722f::t_93564f47648000 92-93
 streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSourceSharingTest.java
   s_9ba0405ef6722f::t_823092973ca651 72-88
 streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/SlsSourceSpec.java
@@ -39,5 +40,9 @@ streamfusion-core/src/main/java/tech/streamfusion/planner/ByteStringSource.java
       },
       "human_author": "yongliu <yongen.ly@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_26b7530c0e939c": 100,
+    "t_93564f47648000": 100
   }
 }
