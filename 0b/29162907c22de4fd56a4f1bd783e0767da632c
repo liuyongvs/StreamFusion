@@ -3,6 +3,7 @@ bin/odps-stream-bench-report.py
 native/engine/src/flink_functions/byte_string_text.rs
   s_9ba0405ef6722f::t_46f7bc70caf7d7 327-359
   s_9ba0405ef6722f::t_cfb43b45aebf10 326
+  s_9ba0405ef6722f::t_03aad67814a8ed 360-361
 dev/tools/checks/stage_javadoc_sources.py
   s_9ba0405ef6722f::t_46f7bc70caf7d7 1-107
 docs/operators/calc-filter-strings.md
@@ -74,6 +75,7 @@ streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StockCompiledPl
 streamfusion-blackhole/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeBlackholeSink.java
   s_9ba0405ef6722f::t_cfb43b45aebf10 31-34
   s_9ba0405ef6722f::t_46f7bc70caf7d7 3,16
+  s_9ba0405ef6722f::t_03aad67814a8ed 30
 bin/sls-source-throughput-bench.sh
   s_9ba0405ef6722f::t_46f7bc70caf7d7 10-12
 docs/flex-poc-v5-rebase.md
@@ -123,5 +125,9 @@ bin/stage-javadoc-sources.py
       },
       "human_author": "yongliu <yongen.ly@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_03aad67814a8ed": 100,
+    "t_7319af0c4e4fd8": 100
   }
 }
