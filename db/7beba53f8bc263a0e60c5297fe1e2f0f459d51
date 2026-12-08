@@ -1,0 +1,45 @@
+docs/deployment.md
+  s_9ba0405ef6722f::t_9d9e7a0c7269aa 5-8,54-58
+  s_9ba0405ef6722f::t_a4bb99f02cb732 59
+streamfusion-loader/src/test/java/flink/connector/odps/MaxComputeTestDependency.java
+  s_9ba0405ef6722f::t_f09e4fda96629c 1-4
+docs/flex-poc-v7.md
+  s_9ba0405ef6722f::t_9d9e7a0c7269aa 3-5
+docs/flex-poc-v7-rebase.md
+  s_9ba0405ef6722f::t_9d9e7a0c7269aa 1-77
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkBlinkBuiltinByteStringSqlHarnessTest.java
+  s_9ba0405ef6722f::t_3197b2f25c069c 1-121
+docs/connectors/index.md
+  s_9ba0405ef6722f::t_9d9e7a0c7269aa 4-5,19
+mkdocs.yml
+  s_9ba0405ef6722f::t_9d9e7a0c7269aa 130
+streamfusion-loader/src/test/java/tech/streamfusion/loader/StreamFusionPlannerLoaderTest.java
+  s_9ba0405ef6722f::t_f09e4fda96629c 126-133
+  s_9ba0405ef6722f::t_b62d1d592c93ec 125
+dev/tools/tests/test_release_modules.py
+  s_9ba0405ef6722f::t_f09e4fda96629c 56,103,149,153-159
+  s_9ba0405ef6722f::t_774a4814872424 160
+docs/connectors/maxcompute.md
+  s_9ba0405ef6722f::t_9d9e7a0c7269aa 3-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "db7beba53f8bc263a0e60c5297fe1e2f0f459d51",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3197b2f25c069c": 100,
+    "t_9d9e7a0c7269aa": 100,
+    "t_f09e4fda96629c": 100
+  }
+}
