@@ -31,6 +31,7 @@ native/engine/src/flink_functions/mod.rs
   s_9ba0405ef6722f::t_b0d45c288da98e 68
 streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StockCompiledPlanLowering.java
   s_9ba0405ef6722f::t_b0d45c288da98e 4193-4196,4205-4206,4208-4212,4217-4226
+  s_9ba0405ef6722f::t_354f159fc6f120 4131,4197-4200,4207
 streamfusion-runtime/src/test/java/tech/streamfusion/runtime/stream/sql/FlinkByteStringConcatSqlHarnessTest.java
   s_9ba0405ef6722f::t_b0d45c288da98e 416-419,426-437,447
 native/engine/src/calc.rs
@@ -54,5 +55,9 @@ streamfusion-core/src/test/java/tech/streamfusion/operator/NativeByteStringCalcT
       },
       "human_author": "yongliu <yongen.ly@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_142c59ff9562b1": 100,
+    "t_354f159fc6f120": 100
   }
 }
