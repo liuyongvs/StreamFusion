@@ -1,0 +1,47 @@
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeOdpsSink.java
+  s_9ba0405ef6722f::t_647cf8e2951f7b 3,18,31-40
+docs/optimizations/odps-stream-tunnel.md
+  s_9ba0405ef6722f::t_647cf8e2951f7b 8,16,20-21,31-37,86-144
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsStreamEncoder.java
+  s_9ba0405ef6722f::t_647cf8e2951f7b 25,70-73,92-98,100,182-189,194
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsStreamStrings.java
+  s_9ba0405ef6722f::t_647cf8e2951f7b 1-82
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsStreamWriter.java
+  s_9ba0405ef6722f::t_647cf8e2951f7b 89-90,108
+streamfusion-odps/pom.xml
+  s_9ba0405ef6722f::t_647cf8e2951f7b 79-96
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsPartitionRouter.java
+  s_9ba0405ef6722f::t_647cf8e2951f7b 19
+streamfusion-core/src/main/java/tech/streamfusion/planner/ByteStringSink.java
+  s_9ba0405ef6722f::t_647cf8e2951f7b 6-9
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/ByteStringInputs.java
+  s_9ba0405ef6722f::t_647cf8e2951f7b 122
+streamfusion-odps/src/test/java/tech/streamfusion/planner/stream/SlsOdpsPipelineTest.java
+  s_9ba0405ef6722f::t_647cf8e2951f7b 1-118
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsArrowBatchAdapter.java
+  s_9ba0405ef6722f::t_647cf8e2951f7b 13-15,18-19,47-51,53-73,76-84
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsByteStringBenchmarkTest.java
+  s_9ba0405ef6722f::t_647cf8e2951f7b 1-194
+docs/connectors/odps.md
+  s_9ba0405ef6722f::t_647cf8e2951f7b 212-231,259-264
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsStreamStringsTest.java
+  s_9ba0405ef6722f::t_647cf8e2951f7b 1-260
+docs/connectors/sls.md
+  s_9ba0405ef6722f::t_647cf8e2951f7b 243-259
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "02334d472f63d9c4dbceb3fe8ab05d8f71b41489",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
