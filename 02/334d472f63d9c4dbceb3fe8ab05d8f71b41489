@@ -43,5 +43,9 @@ docs/connectors/sls.md
       },
       "human_author": "yongliu <yongen.ly@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_d34a6761408902": 100,
+    "t_db4368b642c1ae": 100
   }
 }
