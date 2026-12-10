@@ -1,0 +1,39 @@
+streamfusion-core/src/main/java/tech/streamfusion/arrow/ArrowFileBatch.java
+  s_9ba0405ef6722f::t_b26fc7aada8fe6 19,31-34,40-43,63-66
+streamfusion-core/src/test/java/tech/streamfusion/arrow/ArrowFileBatchTest.java
+  s_9ba0405ef6722f::t_3ec470797ce6af 59-60,91-94,99-103,112-113
+  s_9ba0405ef6722f::t_f3867d7b1d4528 13
+  s_9ba0405ef6722f::t_b26fc7aada8fe6 5,7,10-11,14-16,18,20,29-58,61-90,95-98,104-111,114-118
+docs/connectors/paimon.md
+  s_9ba0405ef6722f::t_b26fc7aada8fe6 90-97
+streamfusion-paimon/src/test/java/tech/streamfusion/paimon/PaimonByteStringSinkTest.java
+  s_9ba0405ef6722f::t_fba3ad4b90db65 65-71,112,269-276
+  s_9ba0405ef6722f::t_3ec470797ce6af 49-54,73,75-76,78-79,83-84,86-87,96-99,103-109,131-132
+  s_9ba0405ef6722f::t_b16ac68dabcbf0 43-48,55-64,72,74,77,80-82,85,88-91,93-95,100-102,110-111,113-130,133-134,277
+  s_9ba0405ef6722f::t_052a77653ee8c4 92
+  s_9ba0405ef6722f::t_9948f20a143128 278
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "05b4935283a3bd36d89f77567b2a2c3b214df365",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_052a77653ee8c4": 122,
+    "t_3ec470797ce6af": 122,
+    "t_b16ac68dabcbf0": 122,
+    "t_b26fc7aada8fe6": 122,
+    "t_f3867d7b1d4528": 122,
+    "t_fba3ad4b90db65": 122
+  }
+}
