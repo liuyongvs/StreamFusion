@@ -1,0 +1,57 @@
+streamfusion-loader/src/test/java/tech/streamfusion/paimon/NativePaimonFileFormat.java
+  s_9ba0405ef6722f::t_9c11967b768adb 1-4
+streamfusion-paimon/src/test/java/tech/streamfusion/paimon/PaimonOperatorDescriptionTest.java
+  s_9ba0405ef6722f::t_9c11967b768adb 38-43,57-59
+streamfusion-loader/src/test/java/tech/streamfusion/loader/PlannerModuleExtensionsTest.java
+  s_9ba0405ef6722f::t_9c11967b768adb 26
+streamfusion-paimon1/src/test/java/tech/streamfusion/paimon/RlakeCompatibilityTest.java
+  s_9ba0405ef6722f::t_9c11967b768adb 1-111
+streamfusion-paimon1/src/test/java/tech/streamfusion/planner/PaimonSourceAdmissionTest.java
+  s_9ba0405ef6722f::t_9c11967b768adb 1-63
+streamfusion-loader/src/test/java/org/apache/paimon/PaimonTestDependency.java
+  s_9ba0405ef6722f::t_9c11967b768adb 1-6
+streamfusion-paimon1/src/main/java/tech/streamfusion/planner/common/PaimonSourceAdmission.java
+  s_9ba0405ef6722f::t_9c11967b768adb 4-5,104-105,132-146
+streamfusion-paimon1/src/main/java/tech/streamfusion/paimon/PaimonVersion.java
+  s_9ba0405ef6722f::t_9c11967b768adb 46,288-289
+streamfusion-paimon1/src/main/resources/META-INF/services/tech.streamfusion.planner.NativePlannerExtension
+  s_9ba0405ef6722f::t_9c11967b768adb 1
+streamfusion-paimon/src/main/resources/META-INF/services/tech.streamfusion.planner.NativePlannerExtension
+  s_9ba0405ef6722f::t_9c11967b768adb 1
+docs/connectors/paimon.md
+  s_9ba0405ef6722f::t_9c11967b768adb 3-52
+streamfusion-loader/src/test/java/tech/streamfusion/loader/StreamFusionPlannerLoaderTest.java
+  s_9ba0405ef6722f::t_9c11967b768adb 125-169
+streamfusion-paimon1/pom.xml
+  s_9ba0405ef6722f::t_9c11967b768adb 11-12,14,20-27,260
+divergences/23-flink-planner-loader-shadow.md
+  s_9ba0405ef6722f::t_9c11967b768adb 45-57
+streamfusion-image-it/src/main/java/tech/streamfusion/imageit/NativePaimonLocalSmokeJob.java
+  s_9ba0405ef6722f::t_9c11967b768adb 1-85
+streamfusion-paimon1/src/main/java/tech/streamfusion/paimon/PaimonMergeOptions.java
+  s_9ba0405ef6722f::t_9c11967b768adb 244
+streamfusion-loader/src/main/java/org/apache/flink/table/planner/loader/PlannerModule.java
+  s_9ba0405ef6722f::t_9c11967b768adb 72-73,79-80,95,305-306,319-335
+pom.xml
+  s_9ba0405ef6722f::t_9c11967b768adb 1006,1009-1013
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "de9f50c472dd69ac9c8336ce3d528b0fbe353bc0",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5fab789278e768": 100,
+    "t_9c11967b768adb": 100
+  }
+}

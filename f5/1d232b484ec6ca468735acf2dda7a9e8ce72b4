@@ -1,0 +1,237 @@
+mkdocs.yml
+  s_9ba0405ef6722f::t_aef10d8d7090a2 72,167-168,239-240
+bin/sls-arrow-source-bench-report.py
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-67
+bin/sls-source-bench-report.py
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-6
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsIsolatedProducer.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-117
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSinkPlannerTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-196
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsArrowSinkWriterTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-213
+docs/optimizations/sls-columnar-sink.md
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-165
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsBenchmarkSources.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-96
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsITSupport.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-287
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsKvSingleFieldTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-100
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSourceParallelismTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-97
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsRowFormatPlannerTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-91
+bin/sls-source-bench.sh
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-3
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsRowFormatSupport.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-213
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/SlsSourceSpec.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-222
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeSlsSink.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-59
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeSlsSource.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-57
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsStockViewSinkFunction.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-79
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSourceBenchmarkITTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-123
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSourceThroughputSupport.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-298
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsStockDecoders.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-58
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSinkEncodingTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-355
+bin/sls-bench.sh
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-116
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSourceDefaultsTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-219
+streamfusion-sls/src/main/resources/META-INF/services/tech.streamfusion.planner.NativePlannerExtension
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1
+bin/sls-arrow-source-bench.sh
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-7
+pom.xml
+  s_9ba0405ef6722f::t_aef10d8d7090a2 735-740
+docs/connectors/sls.md
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-877
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsDirectSourcePlannerTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-83
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSnapshotCompatibilityTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-173
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsArrowSource.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-79
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsConnectorCompatibility.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-32
+bin/tests/test_sls_arrow_source_bench_report.py
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-73
+divergences/README.md
+  s_9ba0405ef6722f::t_aef10d8d7090a2 72-78
+docs/remote-benchmarks.md
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-167
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsColumnarSinkFunction.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-127
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/SlsSinkMatcher.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-360
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsArrowTypes.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-174
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsIsolatedProducerTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-56
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSourceITTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-43
+divergences/32-sls-direct-source-decode.md
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-61
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsDirectSourceTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-531
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsArrowSinkWriter.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-230
+streamfusion-sls/pom.xml
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-275
+streamfusion-core/src/main/java/tech/streamfusion/operator/ArrowBatch.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 328-329
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsTimestampCompatibilityTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-308
+bin/sls-bench-report.py
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-112
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsKvComputedColumnPlanTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-154
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsBatchSizing.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-78
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsShardServer.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-69
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsArrowSourceBenchmarkITTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-140
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsRowFormatTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-375
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsDirectSourceITTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-95
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSourceBenchmarkSupport.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-291
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSourceBenchmarkSupportTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-166
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsITConfig.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-101
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/NativeSlsSourceExecNode.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-80
+streamfusion-loader/src/main/java/org/apache/flink/table/planner/loader/PlannerModule.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 72
+CLAUDE.md
+  s_9ba0405ef6722f::t_aef10d8d7090a2 360-366
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsBenchmarkProfiler.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-71
+docs/connectors/index.md
+  s_9ba0405ef6722f::t_aef10d8d7090a2 10-13
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsContentSplitterBenchmark.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-146
+bin/tests/test_sls_source_throughput_report.py
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-92
+bin/tests/test_sls_bench_report.py
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-204
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSinkLifecycleTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-257
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSinkHarness.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-202
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSourceMetricsTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-228
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsArrowBatchDeserializer.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-186
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsLogSinkWriter.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-140
+docs/benchmarks.md
+  s_9ba0405ef6722f::t_aef10d8d7090a2 17-21
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsArrowPartitionedCalcPlanTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-206
+bin/sls-sink-bench.sh
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-3
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsSinkWriter.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-13
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsSourceMetrics.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-50
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsTextArrowDeserializer.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-388
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsRowITSupportTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-100
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsVectorValues.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-53
+bin/sls-sink-bench-report.py
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-6
+divergences/31-sls-columnar-sink-boundary.md
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-90
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/SlsSourceMatcher.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-244
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsMatcherVendorIsolationTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-105
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsBenchmarkProfilerTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-34
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsArrowBatchDeserializerTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-437
+bin/sls-source-throughput-report.py
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-95
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsArrowExtendedITTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-159
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsRowITConfig.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-67
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsMetadata.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-122
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSinkHarnessTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-98
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSinkITTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-87
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsArrowExtendedTypesTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-438
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSourceThroughputSupportTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-120
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSourcePlannerTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-502
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSinkBenchmarkITTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-159
+bin/sls-source-throughput-bench.sh
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-63
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/SlsPlannerExtension.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-23
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/NativeSlsSinkExecNode.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-64
+docs/optimizations/index.md
+  s_9ba0405ef6722f::t_aef10d8d7090a2 89-91
+docs/optimizations/sls-direct-source.md
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-125
+docs/sls-benchmarks.md
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-621
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsArrowBridge.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-197
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsColumnarLogEncoder.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-106
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSourceLifecycleTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-105
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsArrowSourceBenchmarkSupportTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-221
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSourceThroughputITTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-240
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsRowFormatITTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-99
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsITSupportTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-297
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsArrowSinkBenchmarkITTest.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-125
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsArrowSourceBenchmarkSupport.java
+  s_9ba0405ef6722f::t_aef10d8d7090a2 1-366
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f51d232b484ec6ca468735acf2dda7a9e8ce72b4",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a0fe051fc41f53": 100,
+    "t_aef10d8d7090a2": 100
+  }
+}

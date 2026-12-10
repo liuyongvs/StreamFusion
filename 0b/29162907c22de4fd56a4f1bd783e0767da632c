@@ -1,0 +1,133 @@
+bin/odps-stream-bench-report.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 2,4,6-8,11
+native/engine/src/flink_functions/byte_string_text.rs
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 327-359
+  s_9ba0405ef6722f::t_cfb43b45aebf10 326
+  s_9ba0405ef6722f::t_03aad67814a8ed 360-361
+dev/tools/checks/stage_javadoc_sources.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 1-107
+docs/operators/calc-filter-strings.md
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 473-477
+bin/check-internal-artifacts.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 2,6-8,11
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkEpochMillisTimestampSqlHarnessTest.java
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 3-4
+bin/sls-source-bench-report.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 2,4,6-11
+dev/tools/benchmarks/sls_sink_report.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 1-6
+native/engine/src/calc.rs
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 644-657
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkKeyValueSqlHarnessTest.java
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 3-4
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/runtime/stream/sql/FlinkBlinkByteStringConcatSqlHarnessTest.java
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 61-62,89,117-118,146-147
+bin/sls-sink-bench-report.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 2,4,6-11
+streamfusion-blackhole/src/test/java/tech/streamfusion/blackhole/ArrowBlackholeSinkFunctionTest.java
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 10,35,43-44,47-75
+docs/sls-benchmarks.md
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 620
+bin/sls-bench.sh
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 27-28
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsKvComputedColumnPlanTest.java
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 80,120
+dev/tools/tests/test_stage_javadoc_sources.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 11,13
+dev/tools/tests/test_release_modules.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 14
+dev/tools/benchmarks/sls_report.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 1-116
+mkdocs.yml
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 127
+bin/sls-source-throughput-report.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 2,4,6-8,10-11
+dev/tools/benchmarks/sls_source_report.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 1-6
+dev/tools/benchmarks/sls_throughput_report.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 1-98
+dev/tools/tests/test_internal_artifacts.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 14,30-32
+dev/tools/tests/test_tool_entrypoints.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 23
+streamfusion-runtime/src/test/java/tech/streamfusion/runtime/stream/sql/FlinkByteStringConcatSqlHarnessTest.java
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 149-157
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkLengthSqlHarnessTest.java
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 3-4
+native/engine/src/calc/byte_strings.rs
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 5-9,13-18,23-35,44-45,164-251
+native/engine/src/expr.rs
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 893-901,917-932,965-967
+dev/runtime-layout/operators.tsv
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 41
+docs/connectors/sls.md
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 238-241
+dev/tools/benchmarks/sls_arrow_report.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 1-71
+bin/sls-arrow-source-bench-report.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 2,4,6-8,11
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/ByteStringInputs.java
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 220-221,223-225,233-239,241-244,246,270-293,425,428
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSourceSharingTest.java
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 62-64
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StockCompiledPlanLowering.java
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 4196-4201,4227
+streamfusion-blackhole/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeBlackholeSink.java
+  s_9ba0405ef6722f::t_cfb43b45aebf10 31-34
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 3,16
+  s_9ba0405ef6722f::t_03aad67814a8ed 30
+bin/sls-source-throughput-bench.sh
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 10-12
+docs/flex-poc-v5-rebase.md
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 1-93
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkBlinkConcatSqlHarnessTest.java
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 3-4
+docs/connectors/blackhole.md
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 72-73
+dev/tools/benchmarks/odps_stream_report.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 1-50
+dev/tools/tests/test_sls_arrow_source_bench_report.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 10
+dev/tools/tests/test_sls_bench_report.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 15-16
+dev/tools/checks/internal_artifacts.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 1-165
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsBlinkByteStringCalcTest.java
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 180,183-195
+dev/tools/tests/test_sls_source_throughput_report.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 12
+native/engine/src/flink_functions/byte_string.rs
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 1
+streamfusion-core/src/main/java/tech/streamfusion/planner/ByteStringSource.java
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 5
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeCalc.java
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 287-290
+docs/deployment.md
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 5
+bin/sls-bench-report.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 2,4,6-8,11
+streamfusion-core/pom.xml
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 28-36
+bin/stage-javadoc-sources.py
+  s_9ba0405ef6722f::t_46f7bc70caf7d7 2,6-8,11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0b29162907c22de4fd56a4f1bd783e0767da632c",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_03aad67814a8ed": 100,
+    "t_7319af0c4e4fd8": 100
+  }
+}
