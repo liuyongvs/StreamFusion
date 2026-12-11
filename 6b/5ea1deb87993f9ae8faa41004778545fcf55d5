@@ -1,0 +1,33 @@
+dev/tools/ci/maven_dependencies.py
+  s_9ba0405ef6722f::t_8657bf65ec1e4c 16-17
+  s_9ba0405ef6722f::t_c2162d39430ece 18-20,205-206
+dev/tools/ci/maven_wrapper.py
+  s_9ba0405ef6722f::t_c2162d39430ece 2-55,80-101
+  s_9ba0405ef6722f::t_d500b80d710c8e 1,56-79
+dev/tools/tests/test_ci_maven_wrapper.py
+  s_9ba0405ef6722f::t_8657bf65ec1e4c 1-37,42-74,93-115
+  s_9ba0405ef6722f::t_d500b80d710c8e 38-41,75-92
+docs/ci.md
+  s_9ba0405ef6722f::t_8657bf65ec1e4c 82-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6b5ea1deb87993f9ae8faa41004778545fcf55d5",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8657bf65ec1e4c": 152,
+    "t_c2162d39430ece": 152,
+    "t_d500b80d710c8e": 152
+  }
+}
