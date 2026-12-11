@@ -1,0 +1,63 @@
+streamfusion-paimon/src/test/java/tech/streamfusion/paimon/PaimonAppendRoutingPlanTest.java
+  s_9ba0405ef6722f::t_bdc82592a7bbd7 11,55-78,115-132,136,161
+streamfusion-kafka/src/main/java/tech/streamfusion/planner/stream/KafkaSinkMatcher.java
+  s_9ba0405ef6722f::t_8c09e12e758887 18,133
+.github/workflows/paimon1.yml
+  s_9ba0405ef6722f::t_43b2c24850d71a 80
+streamfusion-runtime/src/test/java/tech/streamfusion/kafka/NativeKafkaSinkSqlPlanTest.java
+  s_9ba0405ef6722f::t_55116bf8cee0a5 23-29,31-60
+  s_9ba0405ef6722f::t_427bd0bf96875e 30
+  s_9ba0405ef6722f::t_ccda0b4d77da41 22,61
+docs/connectors/kafka.md
+  s_9ba0405ef6722f::t_55116bf8cee0a5 120-123
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/FileSinkMatcher.java
+  s_9ba0405ef6722f::t_8c09e12e758887 163
+  s_9ba0405ef6722f::t_54b17788fcfeb3 17,213
+docs/connectors/orc.md
+  s_9ba0405ef6722f::t_55116bf8cee0a5 50-53
+docs/connectors/parquet.md
+  s_9ba0405ef6722f::t_55116bf8cee0a5 52-55
+streamfusion-paimon/src/test/java/tech/streamfusion/planner/stream/PaimonDynamicOptionsTest.java
+  s_9ba0405ef6722f::t_f99bcaab358d98 59-64
+  s_9ba0405ef6722f::t_b519b6de9478a1 1-58,65-71
+streamfusion-core/src/main/java/tech/streamfusion/planner/common/SinkTableOptions.java
+  s_9ba0405ef6722f::t_427bd0bf96875e 15-16
+  s_9ba0405ef6722f::t_8c09e12e758887 1-14,17-21
+streamfusion-paimon/src/main/java/tech/streamfusion/planner/stream/PaimonDynamicOptions.java
+  s_9ba0405ef6722f::t_b519b6de9478a1 15-16,23-26,33,39-52
+streamfusion-paimon1/pom.xml
+  s_9ba0405ef6722f::t_43b2c24850d71a 227
+docs/connectors/paimon.md
+  s_9ba0405ef6722f::t_b519b6de9478a1 730-735
+streamfusion-core/src/test/java/tech/streamfusion/planner/common/SinkTableOptionsTest.java
+  s_9ba0405ef6722f::t_427bd0bf96875e 52-53
+  s_9ba0405ef6722f::t_54b17788fcfeb3 1-44,48-49,51,54-98
+  s_9ba0405ef6722f::t_262db061040619 45-47,50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3584c69816010bc9a26ef351bd7f804888deb8d0",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_262db061040619": 140,
+    "t_427bd0bf96875e": 140,
+    "t_43b2c24850d71a": 140,
+    "t_54b17788fcfeb3": 140,
+    "t_55116bf8cee0a5": 140,
+    "t_8c09e12e758887": 140,
+    "t_b519b6de9478a1": 140,
+    "t_bdc82592a7bbd7": 140,
+    "t_f99bcaab358d98": 140
+  }
+}
