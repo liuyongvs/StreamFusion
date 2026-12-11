@@ -9,6 +9,33 @@ streamfusion-core/src/main/java/tech/streamfusion/arrow/ArrowFileBatch.java
 docs/connectors/paimon.md
   s_9ba0405ef6722f::t_09b1e192dc1cc9 37-43,47
   s_9ba0405ef6722f::t_6b715953e64895 44-46
+  s_9ba0405ef6722f::t_8b7aa393efaf94 741-746
+docs/connectors/parquet.md
+  s_9ba0405ef6722f::t_8b7aa393efaf94 52-55
+streamfusion-paimon1/pom.xml
+  s_9ba0405ef6722f::t_8b7aa393efaf94 227
+.github/workflows/paimon1.yml
+  s_9ba0405ef6722f::t_bb19a068ad3176 80
+streamfusion-paimon/src/test/java/tech/streamfusion/planner/stream/PaimonDynamicOptionsTest.java
+  s_9ba0405ef6722f::t_8b7aa393efaf94 1-71
+docs/connectors/kafka.md
+  s_9ba0405ef6722f::t_8b7aa393efaf94 120-123
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/FileSinkMatcher.java
+  s_9ba0405ef6722f::t_8b7aa393efaf94 17,163,213
+streamfusion-kafka/src/main/java/tech/streamfusion/planner/stream/KafkaSinkMatcher.java
+  s_9ba0405ef6722f::t_8b7aa393efaf94 18,133
+streamfusion-paimon/src/main/java/tech/streamfusion/planner/stream/PaimonDynamicOptions.java
+  s_9ba0405ef6722f::t_8b7aa393efaf94 15-16,23-26,33,39-52
+streamfusion-runtime/src/test/java/tech/streamfusion/kafka/NativeKafkaSinkSqlPlanTest.java
+  s_9ba0405ef6722f::t_8b7aa393efaf94 23-60
+docs/connectors/orc.md
+  s_9ba0405ef6722f::t_8b7aa393efaf94 50-53
+streamfusion-core/src/main/java/tech/streamfusion/planner/common/SinkTableOptions.java
+  s_9ba0405ef6722f::t_8b7aa393efaf94 1-21
+streamfusion-core/src/test/java/tech/streamfusion/planner/common/SinkTableOptionsTest.java
+  s_9ba0405ef6722f::t_8b7aa393efaf94 1-98
+streamfusion-paimon/src/test/java/tech/streamfusion/paimon/PaimonAppendRoutingPlanTest.java
+  s_9ba0405ef6722f::t_8b7aa393efaf94 11,55-78,115-132,136,161
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -28,6 +55,8 @@ docs/connectors/paimon.md
   "trace_turns": {
     "t_09b1e192dc1cc9": 123,
     "t_11cbd1e80b8ed5": 123,
-    "t_1debe92db242bd": 137
+    "t_1debe92db242bd": 137,
+    "t_8b7aa393efaf94": 151,
+    "t_bb19a068ad3176": 151
   }
 }
