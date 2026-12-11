@@ -1,0 +1,31 @@
+dev/tools/tests/test_ci_maven_cache.py
+  s_9ba0405ef6722f::t_30b04110612a73 20-28
+.github/workflows/ci-test-suites.yml
+  s_9ba0405ef6722f::t_794a3bb999af72 661,667-672,680,683
+docs/connectors/maxcompute.md
+  s_9ba0405ef6722f::t_794a3bb999af72 4-5,398,404-408
+  s_9ba0405ef6722f::t_2e4bd1ca0f1f56 10-13
+dev/tools/ci/maven_cache.py
+  s_9ba0405ef6722f::t_30b04110612a73 38-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2685d80949b4acbbc8fa8ba1f6aa129bdfb6811c",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2e4bd1ca0f1f56": 150,
+    "t_30b04110612a73": 150,
+    "t_794a3bb999af72": 150
+  }
+}
