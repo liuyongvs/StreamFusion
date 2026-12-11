@@ -1,0 +1,33 @@
+docs/deployment.md
+  s_9ba0405ef6722f::t_7b4db64ae819a2 64-71
+docs/connectors/maxcompute.md
+  s_9ba0405ef6722f::t_7b4db64ae819a2 8-13
+streamfusion-core/src/test/java/tech/streamfusion/planner/PlannerFactoryRuntimeModeTest.java
+  s_9ba0405ef6722f::t_e38feacec331a9 38
+  s_9ba0405ef6722f::t_7b4db64ae819a2 1-37,39-49
+streamfusion-core/src/main/java/tech/streamfusion/planner/StreamFusionPlannerFactory.java
+  s_9ba0405ef6722f::t_7b4db64ae819a2 18-19,47-49
+  s_9ba0405ef6722f::t_223a77b6c4e78f 50
+docs/operators/batch.md
+  s_9ba0405ef6722f::t_7b4db64ae819a2 3-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5bfd4e0871f57cd4595dd21006d3b4123479ed0c",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_7b4db64ae819a2": 148,
+    "t_e38feacec331a9": 148
+  }
+}
