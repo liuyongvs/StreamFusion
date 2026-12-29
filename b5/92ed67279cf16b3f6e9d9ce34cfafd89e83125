@@ -1,0 +1,34 @@
+streamfusion-core/src/test/java/tech/streamfusion/operator/NativeBatchSortOperatorTest.java
+  s_b1e607a7fbe583::t_840ba0581a0fc5 60-66,85-98,100-108
+  s_b1e607a7fbe583::t_5f52f08570d131 67-84,99
+  s_b1e607a7fbe583::t_5f68a3eaceba57 59
+streamfusion-runtime/src/test/java/tech/streamfusion/runtime/batch/sql/BatchJsonStringIngressSqlTest.java
+  s_b1e607a7fbe583::t_7bc4f4b2f46280 82
+  s_b1e607a7fbe583::t_25bfb623e48108 62,79
+  s_b1e607a7fbe583::t_840ba0581a0fc5 24,53-56
+  s_b1e607a7fbe583::t_dac8e1e13d4836 83
+  s_b1e607a7fbe583::t_c14157c99a32b4 1-23,25-52,57-61,63-78,80-81,84-98
+streamfusion-core/src/main/java/tech/streamfusion/planner/batch/BatchPlanScan.java
+  s_b1e607a7fbe583::t_a43a76c037622c 138,582,584
+  s_b1e607a7fbe583::t_77838f23bc0070 63-64,135-137,139-140,197-198,564,566,583,585-620
+  s_b1e607a7fbe583::t_9b9a66ba3af2d3 621
+docs/operators/batch.md
+  s_b1e607a7fbe583::t_7bc4f4b2f46280 29,34-40
+  s_b1e607a7fbe583::t_87fe949c092153 41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b592ed67279cf16b3f6e9d9ce34cfafd89e83125",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
