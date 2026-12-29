@@ -1,0 +1,33 @@
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StockCompiledPlanLowering.java
+  s_9ba0405ef6722f::t_e0d86e509aa25f 4230
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkBlinkBuiltinByteStringSqlHarnessTest.java
+  s_9ba0405ef6722f::t_e0d86e509aa25f 8,28-29,70-72,80,82,97-99
+  s_9ba0405ef6722f::t_3ead3358fcff42 100-101
+docs/deployment.md
+  s_9ba0405ef6722f::t_b4bcabe272b193 54-55
+docs/flex-poc-v7-rebase.md
+  s_9ba0405ef6722f::t_e0d86e509aa25f 51-53
+  s_9ba0405ef6722f::t_b4bcabe272b193 61-67
+docs/optimizations/scalar-function-kernels.md
+  s_9ba0405ef6722f::t_b4bcabe272b193 345,443
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a954caea24665295f0f0c63f43916f69ec55dc85",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b4bcabe272b193": 100,
+    "t_e0d86e509aa25f": 100
+  }
+}

@@ -1,0 +1,14 @@
+src/test/java/tech/streamfusion/planner/stream/SubstitutionTest.java
+  h_05d51add47747d 1,24,34-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c4c70042a7dfc09de991687128047401d280c9dd",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

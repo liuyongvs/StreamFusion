@@ -1,0 +1,24 @@
+docs/connectors/sls.md
+  h_05d51add47747d 173-174
+docs/deployment.md
+  h_05d51add47747d 5-9,67-68
+docs/flex-poc-v3-rebase.md
+  h_05d51add47747d 3-5
+docs/flex-poc-v4-rebase.md
+  h_05d51add47747d 1-124
+docs/flink-compatibility.md
+  h_05d51add47747d 31
+mkdocs.yml
+  h_05d51add47747d 124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1a63a979076e27aec6cd3677e28f159085dc7d02",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

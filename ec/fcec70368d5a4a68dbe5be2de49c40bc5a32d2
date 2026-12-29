@@ -1,0 +1,27 @@
+streamfusion-core/src/test/java/tech/streamfusion/planner/PlannerFactoryRuntimeModeTest.java
+  s_9ba0405ef6722f::t_a218cedf72423b 1-49
+streamfusion-core/src/main/java/tech/streamfusion/planner/StreamFusionPlannerFactory.java
+  s_9ba0405ef6722f::t_9cd52be0c77a6e 19,42-45
+docs/operators/index.md
+  s_9ba0405ef6722f::t_9cd52be0c77a6e 120-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ecfcec70368d5a4a68dbe5be2de49c40bc5a32d2",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9cd52be0c77a6e": 149,
+    "t_a218cedf72423b": 149
+  }
+}

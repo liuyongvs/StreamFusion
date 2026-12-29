@@ -1,0 +1,24 @@
+docs/connectors/paimon.md
+  h_05d51add47747d 28-50
+streamfusion-paimon1/src/main/java/tech/streamfusion/paimon/NativeAppendSinkWrite.java
+  h_05d51add47747d 83,117,169-171,175-178,196-207,254,263,265-267,273,306,317
+streamfusion-paimon1/src/main/java/tech/streamfusion/paimon/PaimonAppendSequence.java
+  h_05d51add47747d 1-94
+streamfusion-paimon1/src/main/java/tech/streamfusion/paimon/PaimonVersion.java
+  h_05d51add47747d 70-72,80
+streamfusion-paimon1/src/main/java/tech/streamfusion/planner/PaimonSinkMatcher.java
+  h_05d51add47747d 30,99-101
+streamfusion-paimon1/src/test/java/tech/streamfusion/paimon/PaimonAppendSequenceTest.java
+  h_05d51add47747d 1-511
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9d47e0bf73cfd81cd6877d2c0604cf7703361a5d",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

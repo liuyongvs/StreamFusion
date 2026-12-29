@@ -1,0 +1,14 @@
+docs/flex-poc-v4-rebase.md
+  h_05d51add47747d 125-222
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "58e397ad20bec5dd5bac1ea8abb69985909e2988",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

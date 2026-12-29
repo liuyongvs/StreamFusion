@@ -1,0 +1,192 @@
+docs/connectors/sls.md
+  h_05d51add47747d 173-174
+docs/deployment.md
+  h_05d51add47747d 5-9,67-68
+docs/flex-poc-v3-rebase.md
+  h_05d51add47747d 3-5
+docs/flex-poc-v4-rebase.md
+  h_05d51add47747d 1-124,125-222
+docs/flink-compatibility.md
+  h_05d51add47747d 31
+mkdocs.yml
+  h_05d51add47747d 125
+streamfusion-core/src/main/java-flink1.18/tech/streamfusion/compat/FlinkPlanCompat.java
+  h_05d51add47747d 11-25,190
+streamfusion-core/src/main/java/tech/streamfusion/planner/RexExpression.java
+  h_05d51add47747d 837,839,2171,5458,5462,5466
+native/engine/src/flink_functions/bitwise.rs
+  h_05d51add47747d 3,237-242
+streamfusion-core/src/test/java/tech/streamfusion/planner/stream/SubstitutionTest.java
+  h_05d51add47747d 1,24,34-35
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/compat/CanonicalTestCompat.java
+  h_05d51add47747d 96-108
+streamfusion-runtime/src/test/java-flink2.2/tech/streamfusion/compat/CanonicalTestCompat.java
+  h_05d51add47747d 97-109
+streamfusion-runtime/src/test/java/tech/streamfusion/operator/CanonicalJoinPayloadStateTest.java
+  h_05d51add47747d 234
+streamfusion-runtime/src/test/java/tech/streamfusion/operator/CanonicalJoinStateInteropTest.java
+  h_05d51add47747d 798
+streamfusion-blackhole/pom.xml
+  h_05d51add47747d 43
+streamfusion-blackhole/src/main/java/tech/streamfusion/planner/stream/BlackholePlannerExtension.java
+  h_05d51add47747d 1-4,12,14
+streamfusion-blackhole/src/main/java/tech/streamfusion/planner/stream/BlackholeSinkMatcher.java
+  h_05d51add47747d 1-5,38
+streamfusion-blackhole/src/main/java/tech/streamfusion/planner/stream/NativeBlackholeSinkExecNode.java
+  h_05d51add47747d 1-3
+streamfusion-blackhole/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeBlackholeSink.java
+  h_05d51add47747d 1-4
+streamfusion-blackhole/src/test/java/tech/streamfusion/planner/stream/BlackholeConstraintBenchmark.java
+  h_05d51add47747d 1-3,117
+streamfusion-blackhole/src/test/java/tech/streamfusion/planner/stream/BlackholeConstraintSqlTest.java
+  h_05d51add47747d 1-3
+streamfusion-blackhole/src/test/java/tech/streamfusion/planner/stream/BlackholeOperatorDescriptionTest.java
+  h_05d51add47747d 1-3
+streamfusion-blackhole/src/test/java/tech/streamfusion/planner/stream/BlackholeSinkPlannerTest.java
+  h_05d51add47747d 1-4
+streamfusion-odps/pom.xml
+  h_05d51add47747d 60
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/NativeOdpsSinkExecNode.java
+  h_05d51add47747d 1-3
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/NativeOdpsSourceExecNode.java
+  h_05d51add47747d 1-3
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/OdpsPlannerExtension.java
+  h_05d51add47747d 1-5,14,16,22
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/OdpsSinkMatcher.java
+  h_05d51add47747d 1-5,39
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/OdpsSourceMatcher.java
+  h_05d51add47747d 1-4,78
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/OdpsSourceSpec.java
+  h_05d51add47747d 1-3
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeOdpsSink.java
+  h_05d51add47747d 1-4
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeOdpsSource.java
+  h_05d51add47747d 1-5
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsConnectorIsolationTest.java
+  h_05d51add47747d 46
+streamfusion-odps/src/test/java/tech/streamfusion/planner/stream/OdpsMatcherVendorIsolationTest.java
+  h_05d51add47747d 1-3,62
+streamfusion-odps/src/test/java/tech/streamfusion/planner/stream/OdpsSinkPlannerTest.java
+  h_05d51add47747d 1-4
+streamfusion-odps/src/test/java/tech/streamfusion/planner/stream/OdpsSourcePlannerTest.java
+  h_05d51add47747d 1-3
+streamfusion-sls/pom.xml
+  h_05d51add47747d 73
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/NativeSlsSinkExecNode.java
+  h_05d51add47747d 1-3
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/NativeSlsSourceExecNode.java
+  h_05d51add47747d 1-3
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/SlsPlannerExtension.java
+  h_05d51add47747d 1-4,13,15,19
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/SlsSinkMatcher.java
+  h_05d51add47747d 1-6,69
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/SlsSourceMatcher.java
+  h_05d51add47747d 1-4,84
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/SlsSourceSpec.java
+  h_05d51add47747d 1-3
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeSlsSink.java
+  h_05d51add47747d 1-4
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeSlsSource.java
+  h_05d51add47747d 1-5
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsArrowPartitionedCalcPlanTest.java
+  h_05d51add47747d 1-4,198
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsBenchmarkSources.java
+  h_05d51add47747d 1-3
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsKvComputedColumnPlanTest.java
+  h_05d51add47747d 1-3
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsMatcherVendorIsolationTest.java
+  h_05d51add47747d 1-3,51-52
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsOperatorDescriptionTest.java
+  h_05d51add47747d 1-3
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsShardServer.java
+  h_05d51add47747d 1-3
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSinkPlannerTest.java
+  h_05d51add47747d 1-3
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSourceDefaultsTest.java
+  h_05d51add47747d 1-3
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSourceLifecycleTest.java
+  h_05d51add47747d 1-3
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSourceParallelismTest.java
+  h_05d51add47747d 1-3
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSourcePlannerTest.java
+  h_05d51add47747d 1-4
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSourceSharingTest.java
+  h_05d51add47747d 1-3
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsArrowSinkBenchmarkITTest.java
+  h_05d51add47747d 17
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsArrowSourceBenchmarkSupport.java
+  h_05d51add47747d 31
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsArrowSourceBenchmarkSupportTest.java
+  h_05d51add47747d 28
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSourceBenchmarkSupport.java
+  h_05d51add47747d 26
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSourceBenchmarkSupportTest.java
+  h_05d51add47747d 23
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSourceThroughputSupport.java
+  h_05d51add47747d 22
+bin/release-modules.sh
+  h_05d51add47747d 70-72
+streamfusion-loader/src/test/java/tech/streamfusion/loader/BlackholeLoaderPlanTest.java
+  h_05d51add47747d 31
+streamfusion-loader/src/test/java/tech/streamfusion/loader/StreamFusionPlannerLoaderTest.java
+  h_05d51add47747d 191,193
+streamfusion-paimon1/src/test/java/tech/streamfusion/planner/PaimonSourceAdmissionTest.java
+  h_05d51add47747d 19,30,38
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/state/RocksDBBackendSelectionTest.java
+  h_05d51add47747d 30-32,33-38,39-57
+streamfusion-core/src/main/java-flink1.18/tech/streamfusion/compat/RocksDBBackendSelection.java
+  h_05d51add47747d 66-69,128-130
+streamfusion-core/src/main/java/tech/streamfusion/state/CanonicalStateBackend.java
+  h_05d51add47747d 36-42
+bin/test_internal_artifacts.py
+  h_05d51add47747d 49
+bin/test_release_modules.py
+  h_05d51add47747d 73,127
+native/engine/src/calc.rs
+  h_05d51add47747d 440
+native/engine/expression-protocol.json
+  h_05d51add47747d 1505-1516
+native/engine/src/expr.rs
+  h_05d51add47747d 2838-2841
+native/engine/src/expression_protocol.rs
+  h_05d51add47747d 177-179
+native/engine/src/flink_functions/certified.rs
+  h_05d51add47747d 35-37
+native/engine/src/flink_functions/literal_regex.rs
+  h_05d51add47747d 5,13-73,278-355
+native/engine/src/flink_functions/mod.rs
+  h_05d51add47747d 380-388
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkLiteralRegexSqlHarnessTest.java
+  h_05d51add47747d 14-27
+streamfusion-core/src/test/java-flink1.18/tech/streamfusion/planner/LiteralRegexAdmissionTest.java
+  h_05d51add47747d 19,23,56,145-146,153-155
+streamfusion-core/src/main/java/tech/streamfusion/planner/common/CertifiedOp.java
+  h_05d51add47747d 31-33
+streamfusion-blackhole/src/main/resources/META-INF/services/tech.streamfusion.planner.NativePlannerExtension
+  h_05d51add47747d 1
+streamfusion-sls/src/main/resources/META-INF/services/tech.streamfusion.planner.NativePlannerExtension
+  h_05d51add47747d 1
+streamfusion-odps/src/main/resources/META-INF/services/tech.streamfusion.planner.NativePlannerExtension
+  h_05d51add47747d 1
+streamfusion-paimon/src/main/resources/META-INF/services/tech.streamfusion.planner.NativePlannerExtension
+  h_05d51add47747d 1
+streamfusion-paimon1/src/main/resources/META-INF/services/tech.streamfusion.planner.NativePlannerExtension
+  h_05d51add47747d 1
+streamfusion-core/src/test/java-flink1.18/tech/streamfusion/compat/AntStockPlannerScopeTest.java
+  h_05d51add47747d 1-43
+streamfusion-core/src/main/java-flink2.2/tech/streamfusion/compat/FlinkPlanCompat.java
+  h_05d51add47747d 11-15
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/NativeStreamPlanner.java
+  h_05d51add47747d 99-105,109-113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "79617a85d960e7b7257a12bbe815da593897b38f",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

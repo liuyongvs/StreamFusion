@@ -1,0 +1,16 @@
+streamfusion-paimon/src/main/resources/META-INF/services/tech.streamfusion.planner.NativePlannerExtension
+  h_05d51add47747d 1
+streamfusion-paimon1/src/main/resources/META-INF/services/tech.streamfusion.planner.NativePlannerExtension
+  h_05d51add47747d 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "23f9bc5167844556f2bc35b9cd915678f6d0b7ed",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

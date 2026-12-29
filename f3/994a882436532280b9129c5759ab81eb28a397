@@ -1,0 +1,70 @@
+bin/check-internal-artifacts.py
+  h_05d51add47747d 14,79-82
+bin/test_internal_artifacts.py
+  h_05d51add47747d 11,36-37,43,48,83-84,92-95,145-176
+docs/connectors/odps.md
+  h_05d51add47747d 18-27
+docs/connectors/sls.md
+  h_05d51add47747d 5-8,13-26,62,272,285,416,439-440,447-454,457,462-464,467,469-470,473-474,482,487,582-583,587,644-646,657-659
+streamfusion-odps/pom.xml
+  h_05d51add47747d 14-15
+streamfusion-sls/pom.xml
+  h_05d51add47747d 14-15,90,93,101,103,117-124,131-132
+streamfusion-sls/src/main/java/tech/streamfusion/planner/SlsSinkMatcher.java
+  h_05d51add47747d 39,158-159
+streamfusion-sls/src/main/java/tech/streamfusion/planner/SlsSourceMatcher.java
+  h_05d51add47747d 227,269,273
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsArrowBatchDeserializer.java
+  h_05d51add47747d 116,127,129,184
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsArrowBridge.java
+  h_05d51add47747d 14-19,104,126,152,157,162
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsArrowSinkWriter.java
+  h_05d51add47747d 18,169,220
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsConnectorCompatibility.java
+  h_05d51add47747d 6-8,11-14,18-19,23-29
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsIsolatedProducer.java
+  h_05d51add47747d 12-13
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsMetadata.java
+  h_05d51add47747d 13,24,38,48,77,105
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsTextArrowDeserializer.java
+  h_05d51add47747d 95,97
+streamfusion-sls/src/test/java/tech/streamfusion/planner/SlsKvComputedColumnPlanTest.java
+  h_05d51add47747d 92,105
+streamfusion-sls/src/test/java/tech/streamfusion/planner/SlsSinkPlannerTest.java
+  h_05d51add47747d 117,123,132-134,137,139,149,156-175,191,193-194,208,210
+streamfusion-sls/src/test/java/tech/streamfusion/planner/SlsSourcePlannerTest.java
+  h_05d51add47747d 43,45,60-61,129-137,537
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsArrowBatchDeserializerTest.java
+  h_05d51add47747d 251
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsArrowExtendedTypesTest.java
+  h_05d51add47747d 98,100,105,399
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsArrowSinkWriterTest.java
+  h_05d51add47747d 16,165,188
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsDirectSourcePlannerTest.java
+  h_05d51add47747d 34
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsDirectSourceTest.java
+  h_05d51add47747d 205
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsIsolatedProducerTest.java
+  h_05d51add47747d 7
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsKvSingleFieldTest.java
+  h_05d51add47747d 66
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsReleaseCompatibilityTest.java
+  h_05d51add47747d 27,83-84,86,88-91
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsSinkEncodingTest.java
+  h_05d51add47747d 26,262,264,267,284
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsStockDecoders.java
+  h_05d51add47747d 23
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsTimestampCompatibilityTest.java
+  h_05d51add47747d 198,247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f3994a882436532280b9129c5759ab81eb28a397",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

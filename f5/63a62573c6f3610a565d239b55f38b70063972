@@ -1,0 +1,43 @@
+streamfusion-core/src/main/java/tech/streamfusion/operator/RowDataArrowConverter.java
+  s_9ba0405ef6722f::t_823092973ca651 141-144
+docs/operators/calc-filter-strings.md
+  s_9ba0405ef6722f::t_823092973ca651 455-460
+docs/connectors/sls.md
+  s_9ba0405ef6722f::t_823092973ca651 218-249
+streamfusion-core/src/main/java/tech/streamfusion/arrow/StringCacheColumns.java
+  s_9ba0405ef6722f::t_823092973ca651 87,91-108
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeSlsSource.java
+  s_9ba0405ef6722f::t_823092973ca651 3,20,55-75,103-108
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsTextArrowDeserializer.java
+  s_9ba0405ef6722f::t_823092973ca651 17,34-35,39,61-62,88-108,117-138,154-155,177,223,263-265,267-268,276,283-286,291,293,304,306,311,315-320
+divergences/byte-preserving-flink-strings.md
+  s_9ba0405ef6722f::t_823092973ca651 16,19-21,25-26,60-69,72
+streamfusion-sls/src/main/java/tech/streamfusion/sls/SlsVectorValues.java
+  s_9ba0405ef6722f::t_823092973ca651 18-21
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/ByteStringInputs.java
+  s_9ba0405ef6722f::t_823092973ca651 12,38,40-44,49-55,82-90,191-193,201
+streamfusion-sls/src/test/java/tech/streamfusion/planner/stream/SlsSourceSharingTest.java
+  s_9ba0405ef6722f::t_823092973ca651 72-88
+streamfusion-sls/src/main/java/tech/streamfusion/planner/stream/SlsSourceSpec.java
+  s_9ba0405ef6722f::t_823092973ca651 48-49,62-87,97-98,111-127,255-262,320-324
+streamfusion-sls/src/test/java/tech/streamfusion/sls/SlsBlinkByteStringCalcTest.java
+  s_9ba0405ef6722f::t_823092973ca651 1-404
+streamfusion-core/src/main/java/tech/streamfusion/planner/ByteStringSource.java
+  s_9ba0405ef6722f::t_823092973ca651 1-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f563a62573c6f3610a565d239b55f38b70063972",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

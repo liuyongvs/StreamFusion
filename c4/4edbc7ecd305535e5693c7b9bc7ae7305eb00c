@@ -1,0 +1,52 @@
+divergences/byte-preserving-flink-strings.md
+  h_05d51add47747d 15-16,33-54
+docs/operators/calc-filter.md
+  h_05d51add47747d 493-496,502-513,515-519,529-531,1207-1212,1222-1224,1234-1244,1250,1253
+native/engine/src/calc.rs
+  h_05d51add47747d 5-6,210,398-409,412,425-433,443,519-526,534,632-639
+native/engine/src/calc/byte_strings.rs
+  h_05d51add47747d 1-246
+native/engine/src/expr.rs
+  h_05d51add47747d 653-694,704-706,743-744,957,966-973,980-984,1014-1019,1023-1026,3460-3610
+native/engine/src/flink_functions/byte_concat.rs
+  h_05d51add47747d 14-29,55-65,75-77,90-92,97-100,115,131-133,159-191
+native/engine/src/flink_functions/byte_concat_ws.rs
+  h_05d51add47747d 11-18,21,28,33-37,56,127-131,143,161-164,190-230
+native/engine/src/flink_functions/byte_string.rs
+  h_05d51add47747d 1-199
+native/engine/src/flink_functions/mod.rs
+  h_05d51add47747d 66
+src/test/java-flink1.18/tech/streamfusion/FlinkBlinkByteStringConcatSqlHarnessTest.java
+  h_05d51add47747d 1-169
+src/test/java-flink1.18/tech/streamfusion/planner/stream/BlinkConcatCompiledPlanTest.java
+  h_05d51add47747d 1-63
+src/test/java/tech/streamfusion/FlinkByteStringConcatSqlHarnessTest.java
+  h_05d51add47747d 31-36,135
+src/test/java/tech/streamfusion/operator/NativeByteStringCalcTest.java
+  h_05d51add47747d 1-108
+streamfusion-core/src/main/java/tech/streamfusion/operator/NativeCalcOperator.java
+  h_05d51add47747d 89-93
+streamfusion-core/src/main/java/tech/streamfusion/planner/HostStringInputs.java
+  h_05d51add47747d 11,14
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/ByteStringInputs.java
+  h_05d51add47747d 9-11,36,40-74,79,82,86-87,90,105-131,133-137,145-146,160,165,169-171,187,189-193,195-197,199-208,210-227,229-239
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StockCompiledPlanLowering.java
+  h_05d51add47747d 3959-3969,3974-3983
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeCalc.java
+  h_05d51add47747d 147-150,153-159
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalRowDataToArrow.java
+  h_05d51add47747d 151-154
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StreamPlanScan.java
+  h_05d51add47747d 274-281
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c44edbc7ecd305535e5693c7b9bc7ae7305eb00c",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+streamfusion-core/src/test/java/tech/streamfusion/arrow/ArrowFileBatchTest.java
+  s_9ba0405ef6722f::t_6ccf31d3c261a1 59-63,65-66
+  s_9ba0405ef6722f::t_09b1e192dc1cc9 5,7,10-11,13-16,18,20,29-58,64,67-124
+streamfusion-paimon/src/test/java/tech/streamfusion/paimon/PaimonByteStringSinkTest.java
+  s_9ba0405ef6722f::t_ce870bdecd8935 278
+  s_9ba0405ef6722f::t_09b1e192dc1cc9 43-134,269-277
+streamfusion-core/src/main/java/tech/streamfusion/arrow/ArrowFileBatch.java
+  s_9ba0405ef6722f::t_09b1e192dc1cc9 19,31-34,40-43,63-66
+docs/connectors/paimon.md
+  s_9ba0405ef6722f::t_09b1e192dc1cc9 37-43,47
+  s_9ba0405ef6722f::t_6b715953e64895 44-46
+.github/workflows/paimon1.yml
+  s_9ba0405ef6722f::t_11cbd1e80b8ed5 80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b253a65bb34e718f392869819010f691ee9d9cf8",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_09b1e192dc1cc9": 123,
+    "t_11cbd1e80b8ed5": 123,
+    "t_1debe92db242bd": 137
+  }
+}

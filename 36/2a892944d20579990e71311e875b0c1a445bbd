@@ -1,0 +1,43 @@
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StreamPlanScan.java
+  s_9ba0405ef6722f::t_f945278d8b2d50 138
+streamfusion-core/src/main/java-flink2.2/tech/streamfusion/compat/FlinkPlanCompat.java
+  s_9ba0405ef6722f::t_f945278d8b2d50 11-15
+docs/configuration.md
+  s_9ba0405ef6722f::t_f945278d8b2d50 5-7,17-21,33-37
+streamfusion-core/src/test/java/tech/streamfusion/planner/PlannerConfigurationInheritanceTest.java
+  s_9ba0405ef6722f::t_f945278d8b2d50 1-74
+streamfusion-core/src/test/java/tech/streamfusion/planner/stream/SubstitutionTest.java
+  s_9ba0405ef6722f::t_f945278d8b2d50 1-57
+streamfusion-core/src/test/java-flink1.18/tech/streamfusion/compat/AntStockPlannerScopeTest.java
+  s_9ba0405ef6722f::t_f945278d8b2d50 1-43
+streamfusion-loader/src/test/java/tech/streamfusion/loader/StreamFusionPlannerLoaderTest.java
+  s_9ba0405ef6722f::t_f945278d8b2d50 3,7,11,21-23,27,35,115-122,156-159,178,188,193,198,203,211,224,233,252,258,273,282,318,328-332,374-464
+streamfusion-loader/src/main/java/org/apache/flink/table/planner/loader/PlannerModule.java
+  s_9ba0405ef6722f::t_f945278d8b2d50 79-80
+streamfusion-core/src/main/java-flink1.18/tech/streamfusion/compat/FlinkPlanCompat.java
+  s_9ba0405ef6722f::t_f945278d8b2d50 11-25
+streamfusion-loader/src/test/java/com/alipay/flink/ConnectorTestDependency.java
+  s_9ba0405ef6722f::t_f945278d8b2d50 1-4
+docs/operators/calc-filter-routing.md
+  s_9ba0405ef6722f::t_f945278d8b2d50 7-11
+streamfusion-core/src/main/java/tech/streamfusion/planner/StreamFusionPlannerFactory.java
+  s_9ba0405ef6722f::t_f945278d8b2d50 18-19,42-45
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/NativeStreamPlanner.java
+  s_9ba0405ef6722f::t_f945278d8b2d50 91,99-105,109-113,120,232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "362a892944d20579990e71311e875b0c1a445bbd",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

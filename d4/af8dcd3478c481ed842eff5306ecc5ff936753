@@ -1,0 +1,60 @@
+native/engine/src/flink_functions/byte_concat_ws.rs
+  s_9ba0405ef6722f::t_0907e2203b7d20 26,28
+  s_9ba0405ef6722f::t_637fcc948bf569 127
+docs/connectors/sls.md
+  s_9ba0405ef6722f::t_0907e2203b7d20 236-241
+docs/operators/calc-filter-strings.md
+  s_9ba0405ef6722f::t_0907e2203b7d20 480-493
+native/engine/src/flink_functions/mod.rs
+  s_9ba0405ef6722f::t_0907e2203b7d20 33,82
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/runtime/stream/sql/FlinkBlinkByteStringConcatSqlHarnessTest.java
+  s_9ba0405ef6722f::t_0907e2203b7d20 88-111
+streamfusion-runtime/src/benchmark/java/tech/streamfusion/ConditionalByteConcatPipelineBenchmark.java
+  s_9ba0405ef6722f::t_0907e2203b7d20 1-98
+docs/optimizations/conditional-byte-concat.md
+  s_9ba0405ef6722f::t_5f1012c850e4a5 51-57
+  s_9ba0405ef6722f::t_a0d0177cde7f1a 73,75-117
+  s_9ba0405ef6722f::t_7e21fbac809f91 74,119-145,167-192
+  s_9ba0405ef6722f::t_8ed83ca9113ffc 118,146-165
+  s_9ba0405ef6722f::t_69a2b96d8779ed 166
+  s_9ba0405ef6722f::t_357f993d8a2352 1-50,58-72
+streamfusion-runtime/src/test/java/tech/streamfusion/runtime/stream/sql/FlinkByteStringConcatSqlHarnessTest.java
+  s_9ba0405ef6722f::t_0907e2203b7d20 74-86
+native/engine/src/calc/byte_strings.rs
+  s_9ba0405ef6722f::t_0907e2203b7d20 340-342
+native/engine/examples/conditional_byte_concat.rs
+  s_9ba0405ef6722f::t_0907e2203b7d20 1-134
+native/engine/src/flink_functions/if_null.rs
+  s_9ba0405ef6722f::t_0907e2203b7d20 16
+docs/optimizations/index.md
+  s_9ba0405ef6722f::t_357f993d8a2352 83-84
+streamfusion-runtime/src/benchmark/java/tech/streamfusion/planner/ConditionalByteConcatBenchmarkFunctions.java
+  s_9ba0405ef6722f::t_0907e2203b7d20 1-115
+native/engine/src/expr.rs
+  s_9ba0405ef6722f::t_a32af9b0a410ef 1068
+  s_9ba0405ef6722f::t_0907e2203b7d20 911-913,1049-1060,1069,1071,1073,1077-1078,1083-1165,3389-3479,3486-3689
+  s_9ba0405ef6722f::t_26d01b6fcfcc13 1061-1067,1070,1072,1074-1076,1079-1082,3690-3691
+  s_9ba0405ef6722f::t_7ee94c9fa21c9c 3480-3485
+native/engine/src/flink_functions/represented_case_concat.rs
+  s_9ba0405ef6722f::t_637fcc948bf569 68-69,72,77,166-178
+  s_9ba0405ef6722f::t_0907e2203b7d20 1-67,70-71,73-76,78-165,179-424
+docs/benchmarks/results/conditional-byte-concat-2026-12-02.json
+  s_9ba0405ef6722f::t_69a2b96d8779ed 1-1212
+  s_9ba0405ef6722f::t_43ed74ef2a99f6 1213-2603
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d4af8dcd3478c481ed842eff5306ecc5ff936753",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

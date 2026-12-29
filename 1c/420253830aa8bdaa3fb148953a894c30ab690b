@@ -1,0 +1,36 @@
+.claude/wontdos/odps-larger-deflate-buffer.md
+  h_05d51add47747d 1-30
+bin/prepare-odps-benchmark-baseline.py
+  h_05d51add47747d 1-84
+docs/benchmarks/results/odps-stream-hotpath-2026-11-25.csv
+  h_05d51add47747d 1-3749
+docs/benchmarks/results/odps-stream-hotpath-2026-11-25.json
+  h_05d51add47747d 1-2892
+docs/connectors/odps.md
+  h_05d51add47747d 217-221,255-257,391-393
+docs/optimizations/odps-stream-tunnel.md
+  h_05d51add47747d 19-22,46-49,78-107,182-329
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsPartitionRouter.java
+  h_05d51add47747d 3,5,8-9,13,25-28,30-38,40-51,55,60-133,135-136,146-155,163
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsStreamWriter.java
+  h_05d51add47747d 5,38,108,110-117,134-140,144,161-163,203,226,258
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsPartitionRouterTest.java
+  h_05d51add47747d 1-143
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsStreamHotPathBenchmarkTest.java
+  h_05d51add47747d 1-213
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsStreamPairedBenchmarkTest.java
+  h_05d51add47747d 1-143
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsStreamWriterTest.java
+  h_05d51add47747d 21,62,343-383
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1c420253830aa8bdaa3fb148953a894c30ab690b",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

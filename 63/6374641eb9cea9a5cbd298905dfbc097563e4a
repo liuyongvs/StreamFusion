@@ -1,0 +1,23 @@
+docs/operators/index.md
+  s_473b0ca52f4c58::t_ad407b3297e622 45-59
+src/main/java/tech/streamfusion/planner/NativePlannerExtension.java
+  s_473b0ca52f4c58::t_7ffd1799f9a8e7 9-12
+src/main/java/tech/streamfusion/planner/NativePlannerExtensions.java
+  s_473b0ca52f4c58::t_390ef4177b1a1a 1-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "636374641eb9cea9a5cbd298905dfbc097563e4a",
+  "prompts": {},
+  "sessions": {
+    "s_473b0ca52f4c58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b57-2fcc-7be1-a6ed-5ca6526d5994",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

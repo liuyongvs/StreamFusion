@@ -1,0 +1,21 @@
+docs/flex-poc-v6-rebase.md
+  s_9ba0405ef6722f::t_8ce8334fa68a74 3-56,59-68,73-86
+  s_9ba0405ef6722f::t_234834936f2da1 69-72
+  s_9ba0405ef6722f::t_0cc92b25929d12 57-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7b940f97c051e852100bb29ededd5bdd74ab0738",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
