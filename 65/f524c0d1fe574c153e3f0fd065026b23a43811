@@ -1,0 +1,36 @@
+streamfusion-core/src/main/java/tech/streamfusion/planner/batch/BatchPlanScan.java
+  s_b1e607a7fbe583::t_b29939d3911f82 237,555,663,667,670,683-684,689
+  s_b1e607a7fbe583::t_6f8885497aba5d 685-686
+streamfusion-runtime/src/test/java/tech/streamfusion/BatchRepresentedStringEditsSqlTest.java
+  s_b1e607a7fbe583::t_ea3e46816d60c1 1-37,39,45-61
+  s_b1e607a7fbe583::t_881a987c9e08b4 40
+  s_b1e607a7fbe583::t_7f686d460108cf 38,41
+  s_b1e607a7fbe583::t_daaab7ab03c287 42-44
+docs/operators/batch.md
+  s_b1e607a7fbe583::t_a893416889fcaa 26-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "65f524c0d1fe574c153e3f0fd065026b23a43811",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6f8885497aba5d": 68,
+    "t_7f686d460108cf": 68,
+    "t_881a987c9e08b4": 68,
+    "t_a893416889fcaa": 68,
+    "t_b29939d3911f82": 68,
+    "t_daaab7ab03c287": 68,
+    "t_ea3e46816d60c1": 68
+  }
+}
