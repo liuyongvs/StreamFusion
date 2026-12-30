@@ -1,0 +1,43 @@
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StockCompiledPlanLowering.java
+  s_b1e607a7fbe583::t_9896d5ae37cdb5 968,992,4283-4311,4325,4327-4328,4339,4345,4349-4350,4374,4388-4389,4396,4415
+  s_b1e607a7fbe583::t_a8e5f825c5e1de 993
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeCalc.java
+  s_b1e607a7fbe583::t_9896d5ae37cdb5 230
+  s_b1e607a7fbe583::t_456df4723de92c 24,227
+streamfusion-core/src/main/java/tech/streamfusion/planner/HostStringInputs.java
+  s_b1e607a7fbe583::t_9896d5ae37cdb5 32-51
+docs/operators/calc-filter.md
+  s_b1e607a7fbe583::t_9a7e1471c03934 18-23
+streamfusion-runtime/src/test/java/tech/streamfusion/FlinkNestedTimeProjectionSqlTest.java
+  s_b1e607a7fbe583::t_a8e5f825c5e1de 13,23,95-141
+  s_b1e607a7fbe583::t_f91203ea614fb7 142-144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "76466dc8bf082ef07526faa9050ad5f0b532e441",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_196b3c593e9a4e": 68,
+    "t_456df4723de92c": 68,
+    "t_5bfdb12ca81055": 68,
+    "t_719e2eb09758f1": 68,
+    "t_7e73cf7f7e1e65": 68,
+    "t_9896d5ae37cdb5": 68,
+    "t_9a7e1471c03934": 68,
+    "t_9b161e4da16569": 68,
+    "t_9f3305554e6661": 68,
+    "t_a8e5f825c5e1de": 68,
+    "t_c4a8d59707252e": 68
+  }
+}
