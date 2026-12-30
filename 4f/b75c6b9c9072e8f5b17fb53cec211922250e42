@@ -1,0 +1,30 @@
+docs/benchmarks/json-string-consumers.md
+  s_b1e607a7fbe583::t_a388c3d97ed10b 55-56
+  s_b1e607a7fbe583::t_688ea7f910a7ac 60-62
+docs/operators/calc-filter.md
+  s_b1e607a7fbe583::t_688ea7f910a7ac 28-31
+mkdocs.yml
+  s_b1e607a7fbe583::t_688ea7f910a7ac 142
+docs/benchmarks/evidence.md
+  s_b1e607a7fbe583::t_688ea7f910a7ac 33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "4fb75c6b9c9072e8f5b17fb53cec211922250e42",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_688ea7f910a7ac": 68,
+    "t_a388c3d97ed10b": 68
+  }
+}
