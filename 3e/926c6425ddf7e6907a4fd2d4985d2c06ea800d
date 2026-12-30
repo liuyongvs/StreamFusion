@@ -1,0 +1,42 @@
+docs/operators/calc-filter.md
+  s_b1e607a7fbe583::t_8729e873e0fcda 24-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "3e926c6425ddf7e6907a4fd2d4985d2c06ea800d",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_02e26e74a4b670": 68,
+    "t_06919b6af21a1f": 68,
+    "t_149c4e12788af2": 68,
+    "t_196522d81360b7": 68,
+    "t_306fca7802e570": 68,
+    "t_35620401408fed": 68,
+    "t_3eb3e1dfedae46": 68,
+    "t_4dc0f0a2f96615": 68,
+    "t_5b6000dc5aeec8": 68,
+    "t_682ec6921a9298": 68,
+    "t_750f4fcb1d943b": 68,
+    "t_8729e873e0fcda": 68,
+    "t_8faa61ada573c8": 68,
+    "t_93b363ee4ee088": 68,
+    "t_9b73f6912da40e": 68,
+    "t_a614214cdfc451": 68,
+    "t_ad6594eb737f63": 68,
+    "t_bd9a22a00148e3": 68,
+    "t_cc2991b56bb57a": 68,
+    "t_e66e0c75781349": 68,
+    "t_e8f564160da2ba": 68
+  }
+}
