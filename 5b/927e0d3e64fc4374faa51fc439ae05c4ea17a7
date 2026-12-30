@@ -1,0 +1,23 @@
+streamfusion-runtime/src/test/java/tech/streamfusion/FlinkRankStringAggregateSqlTest.java
+  s_b1e607a7fbe583::t_a6d30ee1ab5cdc 18,30-32,54-56,81-82,97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5b927e0d3e64fc4374faa51fc439ae05c4ea17a7",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a6d30ee1ab5cdc": 68,
+    "t_a743933791275f": 68
+  }
+}
