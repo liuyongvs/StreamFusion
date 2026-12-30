@@ -1,0 +1,32 @@
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeColumnarGroupAggregate.java
+  s_b1e607a7fbe583::t_f5a916a9844ec5 103-119
+docs/operators/group-by.md
+  s_b1e607a7fbe583::t_a2b0fc85bc92d6 2762-2769
+streamfusion-runtime/src/test/java/tech/streamfusion/FlinkRankStringAggregateSqlTest.java
+  s_b1e607a7fbe583::t_1971cb4ed79874 1-106
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/ByteStringInputs.java
+  s_b1e607a7fbe583::t_0f2d035ff61c22 79-80,102-106,129-130,137-141,150-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "08c442a5431d51e0331389e09374b4a27907f124",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0f2d035ff61c22": 68,
+    "t_1971cb4ed79874": 68,
+    "t_7313c69a305efe": 68,
+    "t_a2b0fc85bc92d6": 68,
+    "t_f5a916a9844ec5": 68
+  }
+}
