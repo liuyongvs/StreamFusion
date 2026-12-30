@@ -1,0 +1,27 @@
+streamfusion-paimon/src/test/java/tech/streamfusion/paimon/PaimonSnapshotKeyTypesTest.java
+  s_b1e607a7fbe583::t_d51af61cec61f8 120-123
+streamfusion-paimon/src/main/java/tech/streamfusion/paimon/PaimonRustReader.java
+  s_b1e607a7fbe583::t_d51af61cec61f8 190-193,202
+docs/connectors/paimon.md
+  s_b1e607a7fbe583::t_d51af61cec61f8 21-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f3332a80415814dcc70728596fe80a4dc7540384",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0a53a447e298a3": 66,
+    "t_d51af61cec61f8": 66
+  }
+}
