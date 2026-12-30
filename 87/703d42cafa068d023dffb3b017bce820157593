@@ -1,0 +1,69 @@
+streamfusion-core/src/main/java/tech/streamfusion/state/StockGroupTypedStateContract.java
+  s_b1e607a7fbe583::t_682ec6921a9298 214-218,237-240,263,291,414,428
+  s_b1e607a7fbe583::t_bd9a22a00148e3 4
+  s_b1e607a7fbe583::t_a614214cdfc451 130-131,145-157,205-206,292,366-370,415,429,461-466
+  s_b1e607a7fbe583::t_3eb3e1dfedae46 43,79-87,100-102
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StockGroupAggregateSpec.java
+  s_b1e607a7fbe583::t_e8f564160da2ba 212-213,218-219,234
+docs/operators/group-by.md
+  s_b1e607a7fbe583::t_06919b6af21a1f 2770-2780
+  s_b1e607a7fbe583::t_674e6f12dc081f 2781-2784
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StockCompiledPlanLowering.java
+  s_b1e607a7fbe583::t_bd9a22a00148e3 112,189-192,331-342,347-358,367-383,794-795,1017,2706-2708,2771-2781,2835-2836,5071-5073
+  s_b1e607a7fbe583::t_06919b6af21a1f 343-346,359-366
+streamfusion-runtime/src/test/java/tech/streamfusion/planner/stream/CanonicalRankStringAggregateStateTest.java
+  s_b1e607a7fbe583::t_5b6000dc5aeec8 98,107-110,113-117,128-129,139-140,144,152-154
+  s_b1e607a7fbe583::t_ad6594eb737f63 155-167,173-176,180-181,185-198,249-250,258-262,264-265,282
+  s_b1e607a7fbe583::t_2107132b876ab0 5,39-40,48-61,67-68,72-73,76-84,99-106,111-112,118-127,130-138,141-143,145-151,168-172,177-179,182-184,213-216,231-237,239-244,267-281,287-293,296-306,312-313,319-320,328-339,341-352,357-360
+  s_b1e607a7fbe583::t_149c4e12788af2 318
+  s_b1e607a7fbe583::t_306fca7802e570 1-4,6-38,41-47,62-66,69-71,74-75,85-97,199-212,217-230,238,245-248,251-257,263,266,283-286,294-295,307-311,314-317,321-327,340,353-356,361-362
+streamfusion-runtime/src/benchmark/java/tech/streamfusion/JsonConsumerPipelineBenchmark.java
+  s_b1e607a7fbe583::t_7e73cf7f7e1e65 1-29,42-43,47-57,72-74,83,90-91,93-95,97,124-129,132,138-140
+  s_b1e607a7fbe583::t_5bfdb12ca81055 82,89,92
+  s_b1e607a7fbe583::t_2107132b876ab0 30-41,44-46,58-71,75-81,84-88,98-107,109-110,113-116,118-121,130-131,133-137
+  s_b1e607a7fbe583::t_28f6f2f945a061 108
+  s_b1e607a7fbe583::t_3535b7c0b79132 96,111-112,117,122-123
+native/engine/src/group_agg/stock_typed/string_tests.rs
+  s_b1e607a7fbe583::t_e66e0c75781349 130-142
+  s_b1e607a7fbe583::t_4dc0f0a2f96615 37-129,143,150
+  s_b1e607a7fbe583::t_fdadfd3353cbbf 144-149
+streamfusion-runtime/src/test/java/tech/streamfusion/FlinkRankStringAggregateSqlTest.java
+  s_b1e607a7fbe583::t_cc2991b56bb57a 13,78-101
+  s_b1e607a7fbe583::t_39cba71be5ec24 102-104
+native/engine/src/group_agg/stock_typed.rs
+  s_b1e607a7fbe583::t_9b73f6912da40e 38-47,78-88,219-221,256,268-272,392,443,448-457,517-523,530-539,559
+  s_b1e607a7fbe583::t_750f4fcb1d943b 387-389
+  s_b1e607a7fbe583::t_93b363ee4ee088 28,344,386,390-391,481,493,586
+streamfusion-core/src/main/java/tech/streamfusion/state/StockGroupExtremaView.java
+  s_b1e607a7fbe583::t_8faa61ada573c8 1-44,50,53-60,66-73,77-79,88,133-134,144-156,160-162,177,182-199,204-206
+  s_b1e607a7fbe583::t_2107132b876ab0 45-49,51-52,61-65,74-76,80-87,89-132,135-143,157-159,163-176,178-181,200-203
+docs/benchmarks/json-string-consumers.md
+  s_b1e607a7fbe583::t_674e6f12dc081f 1-69
+native/engine/src/group_agg/stock_typed/ffi.rs
+  s_b1e607a7fbe583::t_93b363ee4ee088 30
+docs/benchmarks/json-string-consumers-2026-12-30.json
+  s_b1e607a7fbe583::t_cf123ddfc6cae5 1-144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "87703d42cafa068d023dffb3b017bce820157593",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2107132b876ab0": 68,
+    "t_28f6f2f945a061": 68,
+    "t_3535b7c0b79132": 68,
+    "t_674e6f12dc081f": 68,
+    "t_cf123ddfc6cae5": 68
+  }
+}
