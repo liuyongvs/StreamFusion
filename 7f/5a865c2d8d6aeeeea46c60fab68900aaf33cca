@@ -1,0 +1,32 @@
+streamfusion-paimon/src/main/java/tech/streamfusion/paimon/PaimonRustReader.java
+  s_b1e607a7fbe583::t_0aecc67e201e0f 202,219-221,223-226,229,232,234,237-238,240-247
+  s_b1e607a7fbe583::t_a43a76c037622c 32-38,218,222,227-228,230-231,233,235-236,239
+  s_b1e607a7fbe583::t_ffa5f4f0c2a5ea 248
+docs/connectors/paimon.md
+  s_b1e607a7fbe583::t_9dbd29808e03df 16-23
+  s_b1e607a7fbe583::t_16cf90d27c6501 24
+streamfusion-paimon/src/test/java/tech/streamfusion/paimon/PaimonCompactionMergeEngineTest.java
+  s_b1e607a7fbe583::t_d032ed10374d07 202
+streamfusion-paimon/src/test/java/tech/streamfusion/paimon/PaimonRuntimeTimestampReadTest.java
+  s_b1e607a7fbe583::t_96617d19cdc405 73-74,173-181
+  s_b1e607a7fbe583::t_962b2f19baf1cb 91-115
+  s_b1e607a7fbe583::t_d032ed10374d07 19,30,86-90,116-168
+  s_b1e607a7fbe583::t_c170799485254a 1-18,20-29,31-39,43-72,75-85,169-172,182-183
+  s_b1e607a7fbe583::t_a5e58e43337a8a 40-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "7f5a865c2d8d6aeeeea46c60fab68900aaf33cca",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
