@@ -1,0 +1,16 @@
+.github/workflows/paimon1.yml
+  h_05d51add47747d 70
+docs/ci.md
+  h_05d51add47747d 170-172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0b203ac25e2789bbf3eeb98ad95b806bcfe88c49",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

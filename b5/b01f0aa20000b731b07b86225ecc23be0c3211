@@ -1,0 +1,39 @@
+docs/deployment.md
+  s_9ba0405ef6722f::t_0cc9256edf04a6 44,52,57-62,69,108
+dev/tools/tests/test_internal_artifacts.py
+  s_9ba0405ef6722f::t_db3c95350f8f4b 39-40,46,51-53,100-101,118-126,136
+bin/release-modules.sh
+  s_9ba0405ef6722f::t_db3c95350f8f4b 22-23,72
+streamfusion-maxcompute/pom.xml
+  s_9ba0405ef6722f::t_4addc2c9c60ee0 70-71,81
+dev/tools/checks/internal_artifacts.py
+  s_9ba0405ef6722f::t_db3c95350f8f4b 17-18,67-71
+docs/flex-poc-v7-rebase.md
+  s_9ba0405ef6722f::t_0cc9256edf04a6 20-24
+dev/tools/tests/test_release_modules.py
+  s_9ba0405ef6722f::t_db3c95350f8f4b 72-74,112-134,173
+docs/connectors/maxcompute.md
+  s_9ba0405ef6722f::t_0cc9256edf04a6 3-6,8,20-25,29-30,47,400-405
+  s_9ba0405ef6722f::t_6e0a05592d38bd 406
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b5b01f0aa20000b731b07b86225ecc23be0c3211",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0cc9256edf04a6": 147,
+    "t_4addc2c9c60ee0": 147,
+    "t_db3c95350f8f4b": 147
+  }
+}

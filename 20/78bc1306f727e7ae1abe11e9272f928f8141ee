@@ -1,0 +1,19 @@
+streamfusion-runtime/src/test/java/tech/streamfusion/runtime/batch/sql/BatchJsonStringIngressSqlTest.java
+  s_b1e607a7fbe583::t_0a53a447e298a3 24,45-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "2078bc1306f727e7ae1abe11e9272f928f8141ee",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

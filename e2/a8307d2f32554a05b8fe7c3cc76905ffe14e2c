@@ -1,0 +1,42 @@
+docs/connectors/odps.md
+  h_05d51add47747d 212-231,259-264
+docs/connectors/sls.md
+  h_05d51add47747d 243-259
+docs/optimizations/odps-stream-tunnel.md
+  h_05d51add47747d 8,16,20-21,31-37,86-144
+streamfusion-core/src/main/java/tech/streamfusion/planner/ByteStringSink.java
+  h_05d51add47747d 3-12
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/ByteStringInputs.java
+  h_05d51add47747d 113,179-180
+streamfusion-odps/pom.xml
+  h_05d51add47747d 78-96
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsArrowBatchAdapter.java
+  h_05d51add47747d 13-15,18-19,47-51,53-73,76-84
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsPartitionRouter.java
+  h_05d51add47747d 19
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsStreamEncoder.java
+  h_05d51add47747d 25,70-73,92-98,100,182-195
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsStreamStrings.java
+  h_05d51add47747d 1-82
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsStreamWriter.java
+  h_05d51add47747d 89-90,108
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeOdpsSink.java
+  h_05d51add47747d 3,18,31-40
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsByteStringBenchmarkTest.java
+  h_05d51add47747d 1-194
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsStreamStringsTest.java
+  h_05d51add47747d 1-260
+streamfusion-odps/src/test/java/tech/streamfusion/planner/stream/SlsOdpsPipelineTest.java
+  h_05d51add47747d 1-118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e2a8307d2f32554a05b8fe7c3cc76905ffe14e2c",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

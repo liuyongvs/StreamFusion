@@ -1,0 +1,31 @@
+mkdocs.yml
+  s_9ba0405ef6722f::t_3fcae5f5dc88cc 76
+docs/connectors/index.md
+  s_9ba0405ef6722f::t_3fcae5f5dc88cc 3
+pom.xml
+  s_9ba0405ef6722f::t_3fcae5f5dc88cc 688,691
+dev/tools/tests/test_release_modules.py
+  s_9ba0405ef6722f::t_4b5a1575cf7388 12,21-41
+docs/flex-poc-v7-rebase.md
+  s_9ba0405ef6722f::t_4b5a1575cf7388 1-57
+docs/flex-poc-v7.md
+  s_9ba0405ef6722f::t_4b5a1575cf7388 3-5
+docs/connectors/maxcompute-upstream.md
+  s_9ba0405ef6722f::t_0a40ae4215cf17 1-550
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d67b5f319d02f5d81eac23d5e9fea0ae8dae129e",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

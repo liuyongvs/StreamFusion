@@ -1,0 +1,20 @@
+docs/operators/temporal-functions.md
+  h_05d51add47747d 17,96-99
+native/engine/benches/calc_expressions.rs
+  h_05d51add47747d 206
+native/engine/src/expr.rs
+  h_05d51add47747d 782-786,3390
+src/test/java/tech/streamfusion/planner/EpochMillisTimestampAdmissionTest.java
+  h_05d51add47747d 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "842ad14951d3e8e730e547c522fb3b52ce8cdeae",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

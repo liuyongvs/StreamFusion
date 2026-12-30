@@ -1,0 +1,22 @@
+docs/operators/calc-filter.md
+  h_05d51add47747d 23-27
+src/test/java-flink1.18/tech/streamfusion/compat/AntStockPlannerScopeTest.java
+  h_05d51add47747d 1-43
+streamfusion-core/src/main/java-flink1.18/tech/streamfusion/compat/FlinkPlanCompat.java
+  h_05d51add47747d 11-25
+streamfusion-core/src/main/java-flink2.2/tech/streamfusion/compat/FlinkPlanCompat.java
+  h_05d51add47747d 11-15
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/NativeStreamPlanner.java
+  h_05d51add47747d 99-105,109-113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2d906f6bf95452ec0f8f527771142c93438a9bd5",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

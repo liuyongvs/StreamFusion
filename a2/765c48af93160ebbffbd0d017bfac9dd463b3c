@@ -1,0 +1,18 @@
+bin/release-modules.sh
+  h_05d51add47747d 70-72
+streamfusion-loader/src/test/java/tech/streamfusion/loader/BlackholeLoaderPlanTest.java
+  h_05d51add47747d 31
+streamfusion-loader/src/test/java/tech/streamfusion/loader/StreamFusionPlannerLoaderTest.java
+  h_05d51add47747d 191,193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a2765c48af93160ebbffbd0d017bfac9dd463b3c",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

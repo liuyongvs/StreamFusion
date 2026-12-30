@@ -1,0 +1,60 @@
+native/engine/src/expr.rs
+  s_9ba0405ef6722f::t_1643c6b659cf83 1044-1063,4215-4349
+streamfusion-core/src/main/java/tech/streamfusion/planner/RexExpression.java
+  s_9ba0405ef6722f::t_1643c6b659cf83 1838,2143-2150,3857-3876,5663
+native/engine/src/expression_protocol.rs
+  s_9ba0405ef6722f::t_1643c6b659cf83 393-395
+native/engine/benches/scalar_registry.rs
+  s_9ba0405ef6722f::t_1643c6b659cf83 329-337
+native/engine/benches/calc_expressions.rs
+  s_9ba0405ef6722f::t_1643c6b659cf83 114-120,222-266
+  s_9ba0405ef6722f::t_df530d89cea6a9 841-842
+native/engine/expression-protocol.json
+  s_9ba0405ef6722f::t_1643c6b659cf83 1099-1110
+native/engine/src/bench.rs
+  s_9ba0405ef6722f::t_1643c6b659cf83 1809,2293-2300
+streamfusion-core/src/main/java-flink2.2/tech/streamfusion/compat/FlinkCompat.java
+  s_9ba0405ef6722f::t_1643c6b659cf83 52-55
+streamfusion-core/src/main/java/tech/streamfusion/planner/common/ScalarOp.java
+  s_9ba0405ef6722f::t_1643c6b659cf83 218-220
+docs/operators/calc-filter-temporal.md
+  s_9ba0405ef6722f::t_1643c6b659cf83 74-130
+streamfusion-core/src/main/java-flink1.18/tech/streamfusion/compat/FlinkCompat.java
+  s_9ba0405ef6722f::t_1643c6b659cf83 84-95
+streamfusion-core/src/test/java-flink1.18/tech/streamfusion/planner/KeyValueAdmissionTest.java
+  s_9ba0405ef6722f::t_1643c6b659cf83 1-87
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkKeyValueSqlHarnessTest.java
+  s_9ba0405ef6722f::t_1643c6b659cf83 1-164
+native/engine/src/calc.rs
+  s_9ba0405ef6722f::t_1643c6b659cf83 5-8,203,280-323,417,421,430-498,500,505,558-562,565-581
+native/engine/src/calc/keyvalue_tests.rs
+  s_9ba0405ef6722f::t_1643c6b659cf83 1-155
+native/engine/src/flink_functions/mod.rs
+  s_9ba0405ef6722f::t_1643c6b659cf83 95-96,379
+streamfusion-core/src/test/java-flink1.18/tech/streamfusion/planner/BlinkConcatAdmissionTest.java
+  s_9ba0405ef6722f::t_1643c6b659cf83 1-45
+docs/optimizations/scalar-function-kernels.md
+  s_9ba0405ef6722f::t_1643c6b659cf83 415-434
+native/engine/src/flink_functions/keyvalue_scan.rs
+  s_9ba0405ef6722f::t_1643c6b659cf83 1-573
+native/engine/src/flink_functions/keyvalue.rs
+  s_9ba0405ef6722f::t_1643c6b659cf83 1-298
+streamfusion-runtime/src/test/java-flink1.18/tech/streamfusion/FlinkBlinkConcatSqlHarnessTest.java
+  s_9ba0405ef6722f::t_1643c6b659cf83 1-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ed40c2ae7b5597c3663f4f4be87cc196ea62f947",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

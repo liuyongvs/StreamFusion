@@ -1,0 +1,46 @@
+streamfusion-runtime/src/test/java/tech/streamfusion/FlinkProjectedStringWindowSqlTest.java
+  s_b1e607a7fbe583::t_3b5e9e3dd4b38a 1-81
+streamfusion-core/src/main/java/tech/streamfusion/operator/NativeWindowOperatorCore.java
+  s_b1e607a7fbe583::t_8f261f3478e301 854,923,926,942-947
+  s_b1e607a7fbe583::t_b3307d24e813a8 948-949
+streamfusion-core/src/test/java/tech/streamfusion/operator/ProjectedStringWindowRecoveryTest.java
+  s_b1e607a7fbe583::t_bd49f0b5737d67 1-107
+docs/operators/window-aggregate.md
+  s_b1e607a7fbe583::t_3b5e9e3dd4b38a 24-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "bf0bd8297b968995c0b5fdc8c11ff903cc7d4f19",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0aecc67e201e0f": 65,
+    "t_25bfb623e48108": 65,
+    "t_3b5e9e3dd4b38a": 65,
+    "t_5f52f08570d131": 65,
+    "t_77838f23bc0070": 65,
+    "t_7bc4f4b2f46280": 65,
+    "t_840ba0581a0fc5": 65,
+    "t_8f261f3478e301": 65,
+    "t_962b2f19baf1cb": 65,
+    "t_96617d19cdc405": 65,
+    "t_9dbd29808e03df": 65,
+    "t_a43a76c037622c": 65,
+    "t_a5e58e43337a8a": 65,
+    "t_bd49f0b5737d67": 65,
+    "t_c14157c99a32b4": 65,
+    "t_c170799485254a": 65,
+    "t_d032ed10374d07": 65,
+    "t_dac8e1e13d4836": 65
+  }
+}

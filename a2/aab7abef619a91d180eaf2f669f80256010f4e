@@ -1,0 +1,84 @@
+streamfusion-loader/src/test/java/tech/streamfusion/loader/StreamFusionPlannerLoaderTest.java
+  s_9ba0405ef6722f::t_f5f0505d297c22 204,206
+bin/install-flink.sh
+  s_9ba0405ef6722f::t_f5f0505d297c22 5,7,12,18-20,46-51
+dev/tools/tests/test_check_native_glibc.py
+  s_9ba0405ef6722f::t_f5f0505d297c22 21-26
+docs/deployment.md
+  s_9ba0405ef6722f::t_f5f0505d297c22 1-20,27-80,83-86,89-97,99,127-134,145-148,150-156,158-160,162,164-166,169-171,174-178,180-184,186-188,190-194,196-202,205-209,211-214,216-219,221,229,238-244,246-250,252-256,258,285-287,289-291,293,295-298
+bin/test_internal_artifacts.py
+  s_9ba0405ef6722f::t_f5f0505d297c22 1-175
+pom.xml
+  s_9ba0405ef6722f::t_f5f0505d297c22 88,381-382,492-496,528-542,745-766
+bin/test_stage_javadoc_sources.py
+  s_9ba0405ef6722f::t_f5f0505d297c22 1-184
+docker/native-release.Dockerfile
+  s_9ba0405ef6722f::t_f5f0505d297c22 1-3,5-14,16-22,27,29-39,41-44
+docs/flex-poc-v2-commit-audit.md
+  s_9ba0405ef6722f::t_f5f0505d297c22 1-233
+dev/tools/tests/test_build_release.py
+  s_9ba0405ef6722f::t_f5f0505d297c22 13,17,22-25,32,35,62-63,66-67,70,72,76,81,83,85,88,90-94,97-100,103,106-113,118,122-131
+.github/workflows/release.yml
+  s_9ba0405ef6722f::t_f5f0505d297c22 32-33
+dev/tools/tests/test_paimon1_ci.py
+  s_9ba0405ef6722f::t_f5f0505d297c22 35,56
+dev/tools/tests/test_package_release.py
+  s_9ba0405ef6722f::t_f5f0505d297c22 6,14-23,25-64,66-90
+bin/package-release.sh
+  s_9ba0405ef6722f::t_f5f0505d297c22 5-6,11,13-16,24-29,31,46-47,51-59
+dev/tools/checks/native_glibc.py
+  s_9ba0405ef6722f::t_f5f0505d297c22 4,13,18,21-23,27-34,45,48
+streamfusion-loader/src/test/java/tech/streamfusion/loader/BlackholeLoaderPlanTest.java
+  s_9ba0405ef6722f::t_f5f0505d297c22 31
+bin/check-artifacts.sh
+  s_9ba0405ef6722f::t_f5f0505d297c22 5-7,11,13-16,19,21-24
+bin/stage-javadoc-sources.py
+  s_9ba0405ef6722f::t_f5f0505d297c22 1-107
+bin/build-release.sh
+  s_9ba0405ef6722f::t_f5f0505d297c22 7,13,15,24-25,53,57,103,114-117,127-130,133,194,210-219
+streamfusion-odps/pom.xml
+  s_9ba0405ef6722f::t_f5f0505d297c22 48-51
+streamfusion-blackhole/pom.xml
+  s_9ba0405ef6722f::t_f5f0505d297c22 32-35
+docs/flex-poc-v3-rebase.md
+  s_9ba0405ef6722f::t_f5f0505d297c22 1-807
+streamfusion-sls/pom.xml
+  s_9ba0405ef6722f::t_f5f0505d297c22 61-64
+docker/flink-base.Dockerfile
+  s_9ba0405ef6722f::t_f5f0505d297c22 1-2,7,18,23-27,29
+bin/build-flink-image.sh
+  s_9ba0405ef6722f::t_f5f0505d297c22 15-16,25,70-75,90,104-107,110-140,147,149
+streamfusion-loader/pom.xml
+  s_9ba0405ef6722f::t_f5f0505d297c22 243-258
+docs/flex-poc-v2-migration.md
+  s_9ba0405ef6722f::t_f5f0505d297c22 1-583
+bin/check-internal-artifacts.py
+  s_9ba0405ef6722f::t_f5f0505d297c22 1-153
+bin/test_release_modules.py
+  s_9ba0405ef6722f::t_f5f0505d297c22 1-252
+bin/release-modules.sh
+  s_9ba0405ef6722f::t_f5f0505d297c22 1-127
+mkdocs.yml
+  s_9ba0405ef6722f::t_f5f0505d297c22 124
+docs/flink-compatibility.md
+  s_9ba0405ef6722f::t_f5f0505d297c22 22-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a2aab7abef619a91d180eaf2f669f80256010f4e",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_f5f0505d297c22": 100
+  }
+}

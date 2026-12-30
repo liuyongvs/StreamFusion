@@ -1,0 +1,16 @@
+streamfusion-core/src/main/java-flink1.18/tech/streamfusion/compat/FlinkPlanCompat.java
+  h_05d51add47747d 175
+streamfusion-core/src/main/java/tech/streamfusion/planner/RexExpression.java
+  h_05d51add47747d 725,727
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "383449a5975a861405ff63d36665d4a606e161cb",
+  "prompts": {},
+  "humans": {
+    "h_05d51add47747d": {
+      "author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

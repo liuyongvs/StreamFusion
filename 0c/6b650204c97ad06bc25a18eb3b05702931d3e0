@@ -1,0 +1,49 @@
+streamfusion-paimon1/src/test/java/tech/streamfusion/paimon/RlakeAppendRoutingPlanTest.java
+  s_9ba0405ef6722f::t_d0ed1409267c3c 8
+  s_9ba0405ef6722f::t_2bbf56608e08f1 1-7,9-25,28-37,42-46
+  s_9ba0405ef6722f::t_c17d76b8264d52 38-41
+  s_9ba0405ef6722f::t_8b9ee6a99214a9 26-27
+streamfusion-paimon/src/test/java/tech/streamfusion/paimon/PaimonAppendRoutingRecoveryTest.java
+  s_9ba0405ef6722f::t_2f0eba34d247f4 141-142
+  s_9ba0405ef6722f::t_8e9070924f7b65 138-140
+  s_9ba0405ef6722f::t_24819878ad5a7c 143-145
+streamfusion-paimon/src/test/java/tech/streamfusion/paimon/PaimonAppendRoutingPlanTest.java
+  s_9ba0405ef6722f::t_7d2bd8e0a63c8b 31,34-86,88,124,131,138
+  s_9ba0405ef6722f::t_c28ac1e6f7d55d 4,8-10,25-30,32-33,90,92-94,96-99,104,117-123,126-130,132-137,139-141
+streamfusion-paimon/src/main/java/tech/streamfusion/planner/stream/NativePaimonSinkExecNode.java
+  s_9ba0405ef6722f::t_8aaa4a02c98d05 262-263
+streamfusion-paimon1/src/main/java/tech/streamfusion/planner/stream/PaimonSinkMatcher.java
+  s_9ba0405ef6722f::t_2bbf56608e08f1 155-158
+streamfusion-paimon1/src/main/java/tech/streamfusion/planner/stream/NativePaimonSinkExecNode.java
+  s_9ba0405ef6722f::t_8aaa4a02c98d05 188-189
+.github/workflows/paimon1.yml
+  s_9ba0405ef6722f::t_6e41c2de341c07 70
+docs/ci.md
+  s_9ba0405ef6722f::t_b828016339ff16 667-670
+docs/connectors/paimon.md
+  s_9ba0405ef6722f::t_65133038e641b2 51-53,107-114,116-120
+docs/optimizations/index.md
+  s_9ba0405ef6722f::t_7ea6ac422c9921 75
+docs/optimizations/paimon-local-append.md
+  s_9ba0405ef6722f::t_e711eeb3b52493 1-29
+mkdocs.yml
+  s_9ba0405ef6722f::t_80dfce27cd1408 179
+streamfusion-paimon1/pom.xml
+  s_9ba0405ef6722f::t_610428acac24bb 233
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0c6b650204c97ad06bc25a18eb3b05702931d3e0",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}

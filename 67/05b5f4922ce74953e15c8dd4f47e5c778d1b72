@@ -1,0 +1,104 @@
+streamfusion-loader/src/test/java/tech/streamfusion/loader/PlannerModuleExtensionsTest.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-71
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsSinkITTest.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-77
+pom.xml
+  s_9ba0405ef6722f::t_429f62b4643b3b 736-740
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsPartitionWriter.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-256
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsColumnarSinkFunction.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-91
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsTunnelClient.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-20
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsSinkSpec.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-158
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsSinkE2EITTest.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-124
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsITConfigTest.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-51
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsSettings.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-128
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsITConfig.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-78
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsSqlTestSupport.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-340
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsArrowTypes.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-78
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsPartitionWriterTest.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-369
+docs/optimizations/index.md
+  s_9ba0405ef6722f::t_429f62b4643b3b 92-93
+streamfusion-loader/src/main/java/org/apache/flink/table/planner/loader/PlannerModule.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 73-74
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/OdpsSinkMatcher.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-171
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsPartitionRouter.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-60
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/OdpsPlannerExtension.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-41
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/StreamPhysicalNativeOdpsSink.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-54
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsArrowBatchAdapterTest.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-196
+streamfusion-loader/src/test/java/tech/streamfusion/loader/OdpsLoaderExtensionsTest.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-29
+docs/connectors/index.md
+  s_9ba0405ef6722f::t_429f62b4643b3b 18-21
+streamfusion-odps/pom.xml
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-87
+streamfusion-odps/src/main/resources/META-INF/services/tech.streamfusion.planner.NativePlannerExtension
+  s_9ba0405ef6722f::t_429f62b4643b3b 1
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsConnectorIsolationTest.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-104
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsSinkLifecycleTest.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-46
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsTableMetadata.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-36
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsSinkSpecTest.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-126
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsSqlFixtureTest.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-123
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsTestData.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-94
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsAllocatorTest.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-47
+streamfusion-odps/src/main/java/tech/streamfusion/planner/stream/NativeOdpsSinkExecNode.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-49
+docs/connectors/odps.md
+  s_9ba0405ef6722f::t_429f62b4643b3b 1,3-7,9,11,13-15,17-19,21-24,26-30,32-37,39-41,43-45,47-49,51-334
+mkdocs.yml
+  s_9ba0405ef6722f::t_429f62b4643b3b 74,201
+docs/optimizations/odps-columnar-sink.md
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-54
+divergences/34-odps-columnar-sink.md
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-46
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsSdkClient.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-64
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsAllocator.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-50
+streamfusion-odps/src/main/java/tech/streamfusion/odps/OdpsArrowBatchAdapter.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-149
+streamfusion-odps/src/test/java/tech/streamfusion/odps/OdpsArrowConversionBenchmarkTest.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-83
+streamfusion-odps/src/test/java/tech/streamfusion/planner/stream/OdpsSinkPlannerTest.java
+  s_9ba0405ef6722f::t_429f62b4643b3b 1-281
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6705b5f4922ce74953e15c8dd4f47e5c778d1b72",
+  "prompts": {},
+  "sessions": {
+    "s_9ba0405ef6722f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f8-0069-7b91-90b5-c95ded48e5ea",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_429f62b4643b3b": 100
+  }
+}
