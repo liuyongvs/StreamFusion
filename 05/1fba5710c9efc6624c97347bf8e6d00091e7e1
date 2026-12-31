@@ -1,0 +1,34 @@
+docs/operators/group-by.md
+  s_b1e607a7fbe583::t_62fef3b6fe7f56 2770-2774
+streamfusion-runtime/src/test/java/tech/streamfusion/FlinkStatefulStringIngressSqlTest.java
+  s_b1e607a7fbe583::t_a7f448767e6e14 198-199,212-214,220
+  s_b1e607a7fbe583::t_d69934247f6928 248-256
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "051fba5710c9efc6624c97347bf8e6d00091e7e1",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1469d8af1c526c": 69,
+    "t_4c70d7d3e7ed56": 69,
+    "t_53a83681fbccdc": 69,
+    "t_5f02d5771bfa0b": 69,
+    "t_6050e5185d154e": 69,
+    "t_62fef3b6fe7f56": 69,
+    "t_7a78641b0b392b": 69,
+    "t_a7f448767e6e14": 69,
+    "t_d5752ee8588ef6": 69,
+    "t_d69934247f6928": 69
+  }
+}
