@@ -1,0 +1,45 @@
+streamfusion-runtime/src/test/java/tech/streamfusion/planner/stream/CanonicalDedupRowKeyPlanTest.java
+  s_b1e607a7fbe583::t_327020cf51c322 32,36,38,41
+  s_b1e607a7fbe583::t_066a1abf7f6a08 71,73,76
+  s_b1e607a7fbe583::t_ae1be1a40c99ba 139-143
+  s_b1e607a7fbe583::t_1f9d04cd035a2f 14,24-25,27-31,33-35,37,39-40,42-63,67-70,72,75,77-80,82-83
+  s_b1e607a7fbe583::t_9cb0e968901074 26,64-66,74,81
+docs/operators/calc-filter.md
+  s_b1e607a7fbe583::t_ae1be1a40c99ba 30-35,38
+  s_b1e607a7fbe583::t_42cc69bd22ae3f 36-37
+docs/operators/watermark-assigner.md
+  s_b1e607a7fbe583::t_dfb65ff5e61545 62-68,72
+  s_b1e607a7fbe583::t_42cc69bd22ae3f 69-71
+streamfusion-runtime/src/test/java/tech/streamfusion/planner/stream/CanonicalNestedJoinPlanTest.java
+  s_b1e607a7fbe583::t_ae1be1a40c99ba 60-74,78-81
+  s_b1e607a7fbe583::t_066a1abf7f6a08 75-77
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StockCompiledPlanLowering.java
+  s_b1e607a7fbe583::t_f5432111984669 107,192,4361,4363-4408,4428-4431
+  s_b1e607a7fbe583::t_dfb65ff5e61545 4362,4425-4427
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "e3a7882912455b0ee18faff2b7144f4752fd99dd",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_066a1abf7f6a08": 70,
+    "t_1f9d04cd035a2f": 70,
+    "t_327020cf51c322": 70,
+    "t_42cc69bd22ae3f": 70,
+    "t_9cb0e968901074": 70,
+    "t_ae1be1a40c99ba": 70,
+    "t_dfb65ff5e61545": 70,
+    "t_f5432111984669": 70
+  }
+}
