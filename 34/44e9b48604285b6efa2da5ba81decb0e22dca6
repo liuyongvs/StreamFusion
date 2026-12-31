@@ -1,0 +1,31 @@
+docs/operators/calc-filter.md
+  s_b1e607a7fbe583::t_87301d1dc79381 24-30
+streamfusion-runtime/src/test/java/tech/streamfusion/planner/stream/CanonicalRegularJoinPlanTest.java
+  s_b1e607a7fbe583::t_bb1985e735965f 235
+  s_b1e607a7fbe583::t_8d078b49b27cc3 233-234
+docs/operators/deduplication.md
+  s_b1e607a7fbe583::t_87301d1dc79381 244-248
+docs/operators/unnest-correlate.md
+  s_b1e607a7fbe583::t_87301d1dc79381 235-240
+streamfusion-core/src/main/java/tech/streamfusion/planner/stream/StockCompiledPlanLowering.java
+  s_b1e607a7fbe583::t_bb1985e735965f 4376-4380
+  s_b1e607a7fbe583::t_8d078b49b27cc3 4309-4310,4312,4489
+streamfusion-core/src/main/java/tech/streamfusion/planner/common/CommonRowDataToArrowExecNode.java
+  s_b1e607a7fbe583::t_8d078b49b27cc3 45,196,229-236,246
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "3444e9b48604285b6efa2da5ba81decb0e22dca6",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  }
+}
