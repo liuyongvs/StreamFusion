@@ -1,0 +1,28 @@
+docs/benchmarks/json-string-consumers.md
+  s_b1e607a7fbe583::t_aebfcd87459eac 99-122
+docs/optimizations/columnar-changelog-operators.md
+  s_b1e607a7fbe583::t_aebfcd87459eac 26-27,32-36
+  s_b1e607a7fbe583::t_19c476f389b1b5 37
+docs/benchmarks/json-string-consumer-boundaries-2026-12-31.json
+  s_b1e607a7fbe583::t_3343c3d9a1e308 1-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f671ad45c7f0e2faedfb08747a6048741e5bcd5b",
+  "prompts": {},
+  "sessions": {
+    "s_b1e607a7fbe583": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21af2-8dcb-7213-8a3e-ddeb87632427",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yongliu <yongen.ly@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3343c3d9a1e308": 70,
+    "t_aebfcd87459eac": 70
+  }
+}
